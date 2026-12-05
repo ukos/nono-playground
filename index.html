@@ -4984,7 +4984,14 @@ function bgmStart(){bgmStarted=true;if(!bgmTimer)bgmTimer=setInterval(()=>{if(mo
 function bgmStop(){if(bgmGain){try{bgmGain.disconnect()}catch(e){}bgmGain=null}bgmKey=null}
 // start from the title screen, or from the first touch or key when the title was skipped
 window.addEventListener('w2d-start',()=>{bgmWant=bgmPick()||'field';bgmStart()});
-const firstGesture=()=>{if(!bgmStarted){bgmWant=modalEl.hidden?(bgmPick()||'field'):'title';bgmStart()}};window.addEventListener('pointerdown',firstGesture,{once:true});window.addEventListener('keydown',firstGesture,{once:true});
+// 2026-12-05 fix (user's device report): iOS Safari does not unlock WebAudio from a
+// pointerdown handler alone — a context resumed only there stays suspended on the
+// device and the title screen stays silent (headless Chrome accepts pointerdown,
+// so this passed local tests). Unlock on pointerdown + touchend + click + keydown
+// instead, and keep re-trying resume() on later gestures until the context runs,
+// so the title tune starts while the title screen is still up.
+const firstGesture=()=>{if(!bgmStarted){bgmWant=modalEl.hidden?(bgmPick()||'field'):'title';bgmStart()}else ac()};
+for(const ev of['pointerdown','touchend','click','keydown'])window.addEventListener(ev,firstGesture);
 // the settings get a music switch
 HOOK_openSettings.push(function openSettings52(){const card=modalEl.querySelector('.card');if(!card)return;const row=document.createElement('div');row.className='row';
   row.innerHTML=`<button class="mbtn" id="tBgm" type="button">音楽：${bgmOn?'オン':'オフ'}</button>`;const sRow=card.querySelector('#tS');(sRow?sRow.parentElement:card).after(row);
