@@ -1,7 +1,7 @@
 // 画面表示と操作。状態は engine.js の Session が持ち、ここは毎回それを描き直すだけ。
-import { Session } from './engine.js?v=unlock1205';
-import { indexActors, resolveLayers, layersUsedBy } from './faces.js?v=unlock1205';
-import { Bgm } from './bgm.js?v=unlock1205';
+import { Session } from './engine.js?v=titlebgm1205';
+import { indexActors, resolveLayers, layersUsedBy } from './faces.js?v=titlebgm1205';
+import { Bgm } from './bgm.js?v=titlebgm1205';
 
 // 公開のたびに tools/deploy_playground.py が版（コミット）を入れる。URLに付けて、古いファイルの使い回しを防ぐ
 const V = document.querySelector('meta[name="stage-version"]')?.content || 'dev';
@@ -102,7 +102,8 @@ function workButton(w) {
   m.className = 'meta';
   m.textContent = w.original || (w.test ? '基盤の動作確認用' : '');
   b.append(m);
-  b.addEventListener('click', () => openWork(w.id));
+  // BGMの開始はボタンのハンドラ内から直接呼ぶ（♪トグルの経路と揃える）
+  b.addEventListener('click', () => { Bgm.unlock(); openWork(w.id); });
   li.append(b);
   return li;
 }
@@ -134,6 +135,7 @@ function renderTitle() {
     ul.hidden = open !== c.id;
     for (const w of items) ul.append(workButton(w));
     b.addEventListener('click', () => {
+      Bgm.unlock();
       const willOpen = ul.hidden;
       for (const o of el.list.querySelectorAll('.category')) {
         o.querySelector('.works').hidden = true;
