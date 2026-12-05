@@ -1,6 +1,7 @@
 // 画面表示と操作。状態は engine.js の Session が持ち、ここは毎回それを描き直すだけ。
-import { Session } from './engine.js?v=726e12c';
-import { indexActors, resolveLayers, layersUsedBy } from './faces.js?v=726e12c';
+import { Session } from './engine.js?v=bgm1205';
+import { indexActors, resolveLayers, layersUsedBy } from './faces.js?v=bgm1205';
+import { Bgm } from './bgm.js?v=bgm1205';
 
 // 公開のたびに tools/deploy_playground.py が版（コミット）を入れる。URLに付けて、古いファイルの使い回しを防ぐ
 const V = document.querySelector('meta[name="stage-version"]')?.content || 'dev';
@@ -149,6 +150,7 @@ function renderTitle() {
 }
 
 function goTitle() {
+  Bgm.showTitle();
   work = null;
   el.stage.hidden = true;
   el.title.hidden = false;
@@ -178,6 +180,7 @@ async function openWork(id) {
   el.actors.textContent = '';
   await Promise.all([preload(urls), new Promise((r) => setTimeout(r, 900))]);
   render();
+  Bgm.showStage();
   el.curtain.classList.add('open');
   setTimeout(() => { busy = false; }, 1600);
 }
@@ -348,6 +351,18 @@ window.addEventListener('resize', () => { layoutCurtain(); render(); });
 const missingBg = new Set();
 el.bg.addEventListener('error', () => { missingBg.add(el.bg.getAttribute('src')); el.bg.hidden = true; });
 
+/* ---------- BGM ---------- */
+
+// 音はユーザー操作があって初めて鳴らせる（ブラウザの自動再生制限）
+window.addEventListener('pointerdown', () => Bgm.unlock(), { passive: true });
+const bgmBtn = $('#bgm-toggle');
+function paintBgmBtn() {
+  bgmBtn.classList.toggle('off', !Bgm.isOn());
+  bgmBtn.setAttribute('aria-pressed', String(Bgm.isOn()));
+}
+bgmBtn.addEventListener('pointerup', (e) => { e.stopPropagation(); Bgm.toggle(); paintBgmBtn(); });
+paintBgmBtn();
+
 /* ---------- 起動 ---------- */
 
 (async function boot() {
@@ -356,6 +371,7 @@ el.bg.addEventListener('error', () => { missingBg.add(el.bg.getAttribute('src'))
     actorsDb = indexActors(a);
     works = w.works;
     categories = w.categories || [];
+    Bgm.showTitle();
     renderTitle();
     const q = new URLSearchParams(location.search).get('work');
     if (q && works.some((x) => x.id === q)) await openWork(q);
