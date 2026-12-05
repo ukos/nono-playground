@@ -687,7 +687,7 @@ function heal(n){P.hp=Math.min(P.hpMax,P.hp+n);sfx('heal')}
 
 // ================= sound (starts after the first tap or key)
 let AC=null;
-function ac(){if(!settings.sound)return null;try{if(!AC)AC=new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();return AC}catch(e){return null}}
+function ac(){if(!settings.sound)return null;try{if(!AC)AC=new(window.AudioContext||window.webkitAudioContext)();if(AC.state!=='running')AC.resume();return AC}catch(e){return null}}
 function tone(f0,f1,dur,type='square',vol=.07,delay=0){const a=ac();if(!a)return;const t=a.currentTime+delay,o=a.createOscillator(),gn=a.createGain();o.type=type;o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(Math.max(20,f1),t+dur);gn.gain.setValueAtTime(vol,t);gn.gain.exponentialRampToValueAtTime(.0005,t+dur);o.connect(gn).connect(a.destination);o.start(t);o.stop(t+dur+.02)}
 function noise(dur,vol=.07,hp=800){const a=ac();if(!a)return;const n=a.sampleRate*dur|0,b=a.createBuffer(1,n,a.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(1-i/n);const s=a.createBufferSource();s.buffer=b;const f=a.createBiquadFilter();f.type='highpass';f.frequency.value=hp;const gn=a.createGain();gn.gain.value=vol;s.connect(f).connect(gn).connect(a.destination);s.start()}
 const SFX={swing:()=>noise(.07,.05,2500),hit:()=>tone(330,110,.1),clang:()=>{tone(1400,1300,.08,'square',.05);tone(2100,2000,.06,'square',.03)},break:()=>{tone(700,60,.38,'sawtooth',.09);noise(.25,.07,400)},hurt:()=>tone(200,80,.18,'square',.09),
@@ -4718,9 +4718,17 @@ function showTitle(){const has=hadSave49;
     <div class="row" style="flex-direction:column;gap:8px">${has?'<button class="mbtn" id="tCont" type="button">つづきから</button>':''}<button class="mbtn" id="tNew" type="button">はじめから</button></div>
     <p class="sub" style="text-align:center">冒険は自動で記録される</p>`,el=>{
     const cv=el.querySelector('#ttl');drawLogoD(cv);
-    const go=()=>{closeModal();window.dispatchEvent(new Event('w2d-start'))};
+    // 2026-12-05 spec (user decision): on the title screen, the first tap
+    // anywhere — including on a start button — only starts the music; the
+    // game starts on the second tap of a button. titleTapSeen is set by a
+    // window click listener near firstGesture, which runs after the button
+    // handlers of that same click, so the first tap is always intercepted
+    // here. When music is not wanted (bgmOn off, or sound off), the gate
+    // stays open and the buttons work normally from the first tap.
+    const titleGate=()=>{if(bgmOn&&settings.sound&&!titleTapSeen){bgmWant='title';bgmStart();return true}return false};
+    const go=()=>{if(titleGate())return;closeModal();bgmWant=bgmPick()||'field';bgmStart();window.dispatchEvent(new Event('w2d-start'))};
     if(has)el.querySelector('#tCont').onclick=go;
-    el.querySelector('#tNew').onclick=()=>{if(!has){go();return}
+    el.querySelector('#tNew').onclick=()=>{if(titleGate())return;if(!has){go();return}
       openModal(`<h2>はじめから遊ぶ</h2><p>いまの記録（${S.day}日目）は消えてしまう。よい？</p><div class="row"><button class="mbtn" id="tYes" type="button">消してはじめる</button><button class="mbtn" id="tNo" type="button">やめる</button></div>`,e2=>{
         e2.querySelector('#tNo').onclick=showTitle;e2.querySelector('#tYes').onclick=()=>{try{localStorage.removeItem(SAVEKEY)}catch(e){}resetGame(null);save();hadSave49=false;go()}},false)}},false)}
 WRAP_start.push(function start49(next,d){try{hadSave49=!!d||!!localStorage.getItem(SAVEKEY)}catch(e){}next(d);if(navigator.webdriver&&!location.hash.includes('title'))return;setTimeout(showTitle,120)});
@@ -4984,14 +4992,20 @@ function bgmStart(){bgmStarted=true;if(!bgmTimer)bgmTimer=setInterval(()=>{if(mo
 function bgmStop(){if(bgmGain){try{bgmGain.disconnect()}catch(e){}bgmGain=null}bgmKey=null}
 // start from the title screen, or from the first touch or key when the title was skipped
 window.addEventListener('w2d-start',()=>{bgmWant=bgmPick()||'field';bgmStart()});
-// 2026-12-05 fix (user's device report): iOS Safari does not unlock WebAudio from a
-// pointerdown handler alone — a context resumed only there stays suspended on the
-// device and the title screen stays silent (headless Chrome accepts pointerdown,
-// so this passed local tests). Unlock on pointerdown + touchend + click + keydown
-// instead, and keep re-trying resume() on later gestures until the context runs,
-// so the title tune starts while the title screen is still up.
-const firstGesture=()=>{if(!bgmStarted){bgmWant=modalEl.hidden?(bgmPick()||'field'):'title';bgmStart()}else ac()};
+// 2026-12-05 fix, aligned with THE HUNTED (which plays on the user's iPhone): the
+// AudioContext is created only inside a click / touchend handler and resumed in
+// the same call stack, which is also where the scheduler starts. A pointerdown
+// or a keydown never creates the context — it only re-tries resume() on a
+// context that already exists. resume() is attempted whenever the state is not
+// 'running', which also covers the iOS 'interrupted' state.
+let titleTapSeen=false;
+const firstGesture=e=>{if(!bgmStarted){if(e.type==='click'||e.type==='touchend'){bgmWant=modalEl.hidden?(bgmPick()||'field'):'title';bgmStart()}else if(AC)ac()}else ac()};
 for(const ev of['pointerdown','touchend','click','keydown'])window.addEventListener(ev,firstGesture);
+// title-screen double-tap gate (see titleGate in showTitle): a click that
+// lands while a modal (the title) is up counts as the first tap. Button
+// handlers of that same click run before this listener, so on the first
+// tap they still see titleTapSeen===false and only start the music.
+window.addEventListener('click',()=>{if(!modalEl.hidden)titleTapSeen=true});
 // the settings get a music switch
 HOOK_openSettings.push(function openSettings52(){const card=modalEl.querySelector('.card');if(!card)return;const row=document.createElement('div');row.className='row';
   row.innerHTML=`<button class="mbtn" id="tBgm" type="button">音楽：${bgmOn?'オン':'オフ'}</button>`;const sRow=card.querySelector('#tS');(sRow?sRow.parentElement:card).after(row);
