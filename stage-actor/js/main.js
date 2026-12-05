@@ -1,7 +1,7 @@
 // 画面表示と操作。状態は engine.js の Session が持ち、ここは毎回それを描き直すだけ。
-import { Session } from './engine.js?v=titlebgm1205';
-import { indexActors, resolveLayers, layersUsedBy } from './faces.js?v=titlebgm1205';
-import { Bgm } from './bgm.js?v=titlebgm1205';
+import { Session } from './engine.js?v=firsttap1205';
+import { indexActors, resolveLayers, layersUsedBy } from './faces.js?v=firsttap1205';
+import { Bgm } from './bgm.js?v=firsttap1205';
 
 // 公開のたびに tools/deploy_playground.py が版（コミット）を入れる。URLに付けて、古いファイルの使い回しを防ぐ
 const V = document.querySelector('meta[name="stage-version"]')?.content || 'dev';
@@ -361,12 +361,24 @@ el.bg.addEventListener('error', () => { missingBg.add(el.bg.getAttribute('src'))
 for (const ev of ['pointerdown', 'touchend', 'click', 'keydown']) {
   window.addEventListener(ev, () => Bgm.unlock(), { passive: true });
 }
+// タイトルの共通仕様：1回目のタップは場所を問わずタイトル曲を鳴らすだけで、
+// ボタンの本来の動作（カテゴリ展開／作品オープン）は2回目のタップで初めて起きる。
+// そのため、タイトル内のボタンへの最初の click は捕捉フェーズで受け止めて消費する
+// （pointerdown 等の先行イベントで解錠が済んでいても、この click は動作させない）。
+// BGMがオフのときは消費せず、1回目から通常どおり動作させる。
+let bgmPrimed = false;
+el.title.addEventListener('click', (e) => {
+  if (bgmPrimed || !Bgm.isOn()) return;
+  bgmPrimed = true;
+  Bgm.unlock();
+  if (e.target.closest('button')) { e.preventDefault(); e.stopPropagation(); }
+}, true);
 const bgmBtn = $('#bgm-toggle');
 function paintBgmBtn() {
   bgmBtn.classList.toggle('off', !Bgm.isOn());
   bgmBtn.setAttribute('aria-pressed', String(Bgm.isOn()));
 }
-bgmBtn.addEventListener('pointerup', (e) => { e.stopPropagation(); Bgm.toggle(); paintBgmBtn(); });
+bgmBtn.addEventListener('pointerup', (e) => { e.stopPropagation(); Bgm.toggle(); if (Bgm.isOn()) bgmPrimed = true; paintBgmBtn(); });
 paintBgmBtn();
 
 /* ---------- 起動 ---------- */
