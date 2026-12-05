@@ -1,7 +1,7 @@
 // 画面表示と操作。状態は engine.js の Session が持ち、ここは毎回それを描き直すだけ。
-import { Session } from './engine.js?v=bgm1205';
-import { indexActors, resolveLayers, layersUsedBy } from './faces.js?v=bgm1205';
-import { Bgm } from './bgm.js?v=bgm1205';
+import { Session } from './engine.js?v=unlock1205';
+import { indexActors, resolveLayers, layersUsedBy } from './faces.js?v=unlock1205';
+import { Bgm } from './bgm.js?v=unlock1205';
 
 // 公開のたびに tools/deploy_playground.py が版（コミット）を入れる。URLに付けて、古いファイルの使い回しを防ぐ
 const V = document.querySelector('meta[name="stage-version"]')?.content || 'dev';
@@ -354,7 +354,11 @@ el.bg.addEventListener('error', () => { missingBg.add(el.bg.getAttribute('src'))
 /* ---------- BGM ---------- */
 
 // 音はユーザー操作があって初めて鳴らせる（ブラウザの自動再生制限）
-window.addEventListener('pointerdown', () => Bgm.unlock(), { passive: true });
+// 解錠の起点は4種（iOS Safari は pointerdown だけでは解錠として扱わないため、
+// touchend／click／keydown でも起こし、後続の操作でも再試行する）
+for (const ev of ['pointerdown', 'touchend', 'click', 'keydown']) {
+  window.addEventListener(ev, () => Bgm.unlock(), { passive: true });
+}
 const bgmBtn = $('#bgm-toggle');
 function paintBgmBtn() {
   bgmBtn.classList.toggle('off', !Bgm.isOn());

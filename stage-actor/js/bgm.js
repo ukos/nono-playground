@@ -76,7 +76,7 @@ function schedule() {
 
 function startLoop() {
   if (!ensureCtx()) return;
-  if (ctx.state === 'suspended') ctx.resume();
+  if (ctx.state !== 'running') ctx.resume();
   playing = want;
   nextStep = 0;
   nextTime = ctx.currentTime + 0.06;
@@ -98,7 +98,7 @@ export const Bgm = {
     if (!on) return;
     if (!ctx) { if (!ensureCtx()) return; }
     if (!playing) startLoop();
-    else if (ctx.state === 'suspended') ctx.resume();
+    else if (ctx.state !== 'running') ctx.resume();
   },
   showTitle() { want = 'title'; if (on && ctx && playing !== 'title') startLoop(); },
   showStage() { want = 'stage'; if (on && ctx && playing !== 'stage') startLoop(); },
@@ -114,5 +114,5 @@ export const Bgm = {
 document.addEventListener('visibilitychange', () => {
   if (!ctx) return;
   if (document.hidden) { if (ctx.state === 'running') ctx.suspend(); }
-  else if (on && playing && ctx.state === 'suspended') ctx.resume();
+  else if (on && playing && ctx.state !== 'running') ctx.resume();
 });
