@@ -36,6 +36,9 @@ function ensureCtx() {
   master.gain.value = 0.9;
   const comp = ctx.createDynamicsCompressor();
   master.connect(comp); comp.connect(ctx.destination);
+  // NONO GAMES 標準の効果音（nono-sfx）を同じ音声基盤に載せる。
+  // master を共有するので、BGM の ON/OFF（toggle で ctx を suspend）がそのまま効果音にも効く。
+  if (typeof sfxInit === 'function') { try { sfxInit(ctx, master, 'sfx/'); } catch (e) { /* 効果音が無くても BGM は続ける */ } }
   return true;
 }
 

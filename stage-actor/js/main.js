@@ -1,7 +1,10 @@
 // 画面表示と操作。状態は engine.js の Session が持ち、ここは毎回それを描き直すだけ。
-import { Session } from './engine.js?v=firsttap1205';
-import { indexActors, resolveLayers, layersUsedBy } from './faces.js?v=firsttap1205';
-import { Bgm } from './bgm.js?v=firsttap1205';
+import { Session } from './engine.js?v=sfx1207';
+import { indexActors, resolveLayers, layersUsedBy } from './faces.js?v=sfx1207';
+import { Bgm } from './bgm.js?v=sfx1207';
+
+// 効果音（NONO GAMES 標準 nono-sfx）。共通部品が読み込めていない環境では何もしない。
+function se(name, opt) { try { if (typeof sfx === 'function') sfx(name, opt); } catch (e) { /* 効果音が無くても本編は続ける */ } }
 
 // 公開のたびに tools/deploy_playground.py が版（コミット）を入れる。URLに付けて、古いファイルの使い回しを防ぐ
 const V = document.querySelector('meta[name="stage-version"]')?.content || 'dev';
@@ -103,7 +106,7 @@ function workButton(w) {
   m.textContent = w.original || (w.test ? '基盤の動作確認用' : '');
   b.append(m);
   // BGMの開始はボタンのハンドラ内から直接呼ぶ（♪トグルの経路と揃える）
-  b.addEventListener('click', () => { Bgm.unlock(); openWork(w.id); });
+  b.addEventListener('click', () => { Bgm.unlock(); se('ui', { vol: 0.7 }); openWork(w.id); });
   li.append(b);
   return li;
 }
@@ -137,6 +140,7 @@ function renderTitle() {
     b.addEventListener('click', () => {
       Bgm.unlock();
       const willOpen = ul.hidden;
+      se(willOpen ? 'openCat' : 'closeCat', { vol: 0.7 });
       for (const o of el.list.querySelectorAll('.category')) {
         o.querySelector('.works').hidden = true;
         o.querySelector('.cat').setAttribute('aria-expanded', 'false');
@@ -152,6 +156,7 @@ function renderTitle() {
 }
 
 function goTitle() {
+  se('curtainClose', { vol: 0.8 });
   Bgm.showTitle();
   work = null;
   el.stage.hidden = true;
@@ -183,6 +188,8 @@ async function openWork(id) {
   await Promise.all([preload(urls), new Promise((r) => setTimeout(r, 900))]);
   render();
   Bgm.showStage();
+  se('bell', { vol: 0.35 });
+  se('curtainOpen', { vol: 0.9 });
   el.curtain.classList.add('open');
   setTimeout(() => { busy = false; }, 1600);
 }
@@ -317,7 +324,7 @@ function renderChoices(stop) {
     const b = document.createElement('button');
     b.type = 'button';
     b.textContent = t;
-    b.addEventListener('pointerup', (e) => { e.stopPropagation(); if (work.session.choose(k)) render(); });
+    b.addEventListener('pointerup', (e) => { e.stopPropagation(); if (work.session.choose(k)) { se('choose', { vol: 0.7 }); render(); } });
     box.append(b);
   });
 }
@@ -328,11 +335,11 @@ function next() {
   if (!work || busy) return;
   const s = work.session;
   if (s.atEnd) return goTitle();
-  if (s.next()) render();
+  if (s.next()) { se('page', { vol: 0.6 }); render(); }
 }
 function back() {
   if (!work || busy) return;
-  if (work.session.back()) render();
+  if (work.session.back()) { se('back', { vol: 0.6 }); render(); }
 }
 
 el.stage.addEventListener('pointerup', (e) => {
