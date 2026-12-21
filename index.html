@@ -113,8 +113,9 @@ body{height:var(--ih146,100%);margin:0;background:var(--bg);color:var(--fg);font
 // separate place ('nono-hakoniwa-uat'): every read, write and removal of the normal save goes there instead, so trying the
 // trial box never touches the real adventure. This must run before anything reads the save, so it is the first file.
 // The rest of the お試し (the box at once, the garden opening, the helper buttons) is in 157_hk-uat.js.
-const HKUAT=/[?&]hakoniwa(=|&|$)/.test(location.search);
-if(HKUAT){try{const S0=Storage.prototype,gi=S0.getItem,si=S0.setItem,ri=S0.removeItem,R=k=>k==='wild2d-fc-v3'?'nono-hakoniwa-uat':k;
+const HKPROD=/[?&]hakoniwa=(prod|standalone)(&|$)/.test(location.search);
+const HKUAT=!HKPROD&&/[?&]hakoniwa(=|&|$)/.test(location.search);
+if(HKPROD||HKUAT){try{const S0=Storage.prototype,gi=S0.getItem,si=S0.setItem,ri=S0.removeItem,R=k=>k==='wild2d-fc-v3'?(HKPROD?'hakoniwa_save_v1':'nono-hakoniwa-uat'):k;
   S0.getItem=function(k){return gi.call(this,R(k))};S0.setItem=function(k,v){return si.call(this,R(k),v)};S0.removeItem=function(k){return ri.call(this,R(k))}}catch(e){}}
 
 (()=>{'use strict';
@@ -8650,6 +8651,58 @@ if(HKUAT){
     row.querySelector('#hkUWipe').onclick=()=>{const keep=HK.box;HK=hkNew152();HK.box=keep;HK.meet=3;save();closeModal();hkPlaza152();toast('お試しの記録を消した',2)};
     return r};
   // the garden's own wardrobe and the result screen go through hkPlaza152 by name, so the helpers show there too
+}
+// ================= 2026-12-21: 箱庭の試練箱・製品版 (standalone product mode, ?hakoniwa=prod). The code is shared with the
+// main game; only the entry, the save key ('hakoniwa_save_v1', redirected in the first file), the title screen, the garden
+// theme and the trial list differ. Trial 9 (好敵手の連戦, 'rival') is left out: it depends on the main game's win flags,
+// so the product has 10 trials. Rewards stay inside the product save and never reach the main game.
+if(HKPROD){
+  {const h=document.querySelector('#bar h1');if(h)h.textContent='箱庭の試練箱';document.title='箱庭の試練箱 — NONO: Blade of the Dawn';
+   const ai=document.querySelector('link[rel="apple-touch-icon"]');if(ai)ai.href='hakoniwa-icon-180.png';
+   const fi=document.querySelector('link[rel="icon"]');if(fi)fi.href='hakoniwa-icon-192.png'}
+  const fl=document.createElement('link');fl.rel='stylesheet';fl.href='https://fonts.googleapis.com/css2?family=DotGothic16&display=swap';document.head.appendChild(fl);
+  const st=document.createElement('style');st.textContent=`
+.card.hkprod{background:#f7f4e8;color:#37451f;border:6px solid #ded5b8;box-shadow:0 0 0 3px #6a7256,0 0 0 9px #2f3a22;border-radius:16px;font-family:'DotGothic16',var(--font)}
+.card.hkprod h2{color:#44502c}.card.hkprod .sub{color:#5c6a42}
+.card.hkprod .mbtn{background:#cdd6a4;color:#2e3a1c;border:2px solid #55663a;padding:8px 4px;white-space:nowrap}
+.card.hkprod [data-g]{min-width:0!important;flex:1 1 0}
+.card.hkprod b{color:#44502c!important}
+.card.hkprod .mbtn:hover:not(:disabled){border-color:#2e3a1c;background:#dbe3b2}
+.card.hkprodtitle{max-width:600px;height:100%;padding-top:calc(env(safe-area-inset-top,0px) + 20px);padding-left:20px;padding-right:20px}
+.hkp{display:flex;flex-direction:column;gap:20px;height:100%;min-height:0}
+.hkp-left{flex:none}.hkp-logo-p{display:block;width:100%;height:auto}.hkp-logo-l{display:none}
+.hkp-right{display:flex;flex-direction:column;gap:12px;min-height:0;flex:1}
+.hkp-list{display:flex;flex-direction:column;gap:12px;overflow:auto;min-height:0}
+.hkp-trial{border:2px solid #7a8757;border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:6px;background:#e3dfc2}
+.hkp-trial b{color:#44502c}
+.card.hkprod .mbtn.danger{background:#e9cabd;border-color:#a83a2c;color:#6a2418}
+@media (orientation:landscape){.card.hkprodtitle{max-width:920px}.hkp{flex-direction:row}.hkp-left{flex:1}.hkp-right{flex:1.25;overflow:auto}.hkp-logo-p{display:none}.hkp-logo-l{display:block;width:100%;height:auto}}
+`;document.head.appendChild(st);
+  const hkProdFix=()=>{const i=HKIDS.indexOf('rival');if(i>=0)HKIDS.splice(i,1)};
+  // the garden (plaza): product theme, product wording, and its back button returns to the product title, never to the world
+  const plazaP=hkPlaza152;hkPlaza152=function(...a){hkProdFix();const r=plazaP(...a);const card=modalEl.querySelector('.card');if(!card)return r;card.classList.add('hkprod');
+    const sub=card.querySelector('p.sub');if(sub)sub.textContent=`星空の小さな庭。${HKIDS.length}つの試練から選ぶ。クリアすると、この箱庭の中で使える報酬がもらえる。`;
+    const back=card.querySelector('#hkBack');if(back){back.textContent='タイトルへ戻る';back.onclick=()=>{closeModal();HKS=null;paused=false;last=performance.now();hkProdTitle()}}
+    return r};
+  // the product title screen (standard v1.1): portrait = logo on top, trials chosen in the scrolling area below;
+  // landscape = logo in the left pane, menu and trials in the scrolling right pane
+  function hkProdTitle(){hkProdFix();
+    const has=hadSave49
+    const card=id=>{const G=HKG[id];if(!G)return'';const rows=HKDIFF.map(d=>{const r=HK.rec[id]&&HK.rec[id][d];return`<button class="mbtn" type="button" data-g="${id}" data-d="${d}" style="min-width:90px">${HKDN[d]}<br><small>${r&&r.hi?r.hi+(r.rank?'・'+HKRN[r.rank]:''):'—'}</small></button>`}).join('');
+      return`<div class="hkp-trial"><b>${hkImg(hkU(...(G.iconK||['icons',G.icon])),24)} ${G.name}</b><span class="sub">主人公：${G.hero}　${G.goal}</span><span class="sub">報酬：${G.reward}${HK.rew[id]?'（受け取り済み）':''}</span><div class="row">${rows}</div></div>`};
+    const wear=hkWearHtml152('yui')+hkWearHtml152('rei');
+    const hasRec=Object.keys(HK.rec).length>0||Object.keys(HK.rew).length>0||HK.titles.length>0;
+    const wipe=hasRec?'<button class="mbtn danger" id="hkPWipe" type="button" style="min-height:56px">記録を消す</button>':'';
+    openModal(`<div class="hkp"><div class="hkp-left"><img class="hkp-logo-p" src="hakoniwa-logo-portrait.jpg" alt="箱庭の試練箱"><img class="hkp-logo-l" src="hakoniwa-logo-landscape.jpg" alt="箱庭の試練箱"></div><div class="hkp-right">${has?'<div class="row" style="flex-direction:column;gap:12px"><button class="mbtn" id="hkPCont" type="button" style="min-height:56px">つづきから</button></div>':''}<p class="sub">${HKIDS.length}つの試練から選ぶと、すぐに始まる。</p><div class="hkp-list">${HKIDS.map(card).join('')}${wipe}${wear}</div></div></div>`,el=>{
+      el.querySelector('.card').classList.add('hkprod','hkprodtitle');
+      const startBox=()=>{if(!HK.box){HK.box=true;HK.meet=Math.max(HK.meet|0,3);save()}};
+      const go=()=>{startBox();closeModal();hkOpen152()};
+      const cont=el.querySelector('#hkPCont');if(cont)cont.onclick=go;
+      const wp=el.querySelector('#hkPWipe');if(wp)wp.onclick=()=>{if(!(confirm('箱庭の記録をすべて消しますか？')&&confirm('本当に消しますか？報酬や衣装もすべて消えます。')&&confirm('最後の確認です。記録を消しますか？')))return;
+        const keep=HK.box;HK=hkNew152();HK.box=keep;HK.meet=3;save();closeModal();hkProdTitle();toast('記録を消した',2)};
+      el.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{startBox();closeModal();hkStart152(b.dataset.g,b.dataset.d)});
+      hkWearBind152(el,hkProdTitle)},false)}
+  showTitle=hkProdTitle;window.__w2dArt.hkProdTitle=hkProdTitle;
 }
 // ================= 2026-11-12: 月下の瓦砕き (object spec 39-9). The fourth trial: Rei on a moonlit castle roof bounces a glowing
 // temari (鞠) off her open iron fan and breaks the roof tiles above, board after board.
