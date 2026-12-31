@@ -1,0 +1,778 @@
+{
+  "meta": {
+    "id": "chasm-01",
+    "title": "穴の底の記録 ―帝国の門―",
+    "original": "探索ゲーム『CHASM: Subterranean Adventure』のシナリオを基にしたNONO座新作",
+    "adaptation": "moderate",
+    "format": "v3",
+    "minutes": 20,
+    "synopsis": "口径およそ30メートルの陥没穴が開いて三日。先行調査員二人の消息が絶えた穴へ、探検家は記録と足跡をたどり降りていく。第4層でキキミミと出会い、480メートルの地下水面で内側から開く帝国の門に立つ。",
+    "note": "本脚本はゲームのシナリオを舞台用に再構成した翻案であり、ゲーム内の文章の転載ではない。"
+  },
+  "cast": [
+    {
+      "role": "狂言回し",
+      "actor": "nono_jester",
+      "costume": "default"
+    },
+    {
+      "role": "主人公",
+      "actor": "chasm_hero",
+      "costume": "default"
+    },
+    {
+      "role": "キキミミ",
+      "actor": "chasm_kikimimi",
+      "costume": "default"
+    }
+  ],
+  "backgrounds": {
+    "sinkhole_edge": "bg/sinkhole_edge-2048x1152.png",
+    "crystal_cave": "bg/crystal_cave-2048x1152.png",
+    "lime_terraces": "bg/lime_terraces-2048x1152.png",
+    "underground_lake": "bg/underground_lake-2048x1152.png",
+    "empire_gate": "bg/empire_gate-2048x1152.png"
+  },
+  "steps": [
+    {
+      "op": "bg",
+      "src": null
+    },
+    {
+      "op": "show",
+      "actor": "nono_jester",
+      "pos": "center"
+    },
+    {
+      "op": "say",
+      "actor": "nono_jester",
+      "text": "アスファルトが割れて三日。声の届かぬ縦穴の口で、今宵の幕が上がる。"
+    },
+    {
+      "op": "say",
+      "actor": "nono_jester",
+      "text": "公式の紙は「原因調査中」。古井戸の噂は「底が抜ける」。"
+    },
+    {
+      "op": "say",
+      "actor": "nono_jester",
+      "text": "先に入った二人きり。残されたのは、まだ名のない耳の震え。"
+    },
+    {
+      "op": "hide",
+      "actor": "nono_jester"
+    },
+    {
+      "op": "bg",
+      "src": "sinkhole_edge",
+      "mode": "full"
+    },
+    {
+      "op": "bg",
+      "src": "sinkhole_edge"
+    },
+    {
+      "op": "nar",
+      "text": "第1層、60m。口径およそ30mの穴の縁に、市の封鎖札と古い町内の張り紙が並ぶ。"
+    },
+    {
+      "op": "nar",
+      "text": "割れたアスファルトの下に、水道管と土の断面が剥き出しになっている。"
+    },
+    {
+      "op": "show",
+      "actor": "chasm_hero",
+      "pos": "left"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "市は「原因調査中」。町内は「昔から井戸の水が逃げる」。",
+      "eyes": "normal"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "……どちらにせよ、杭は打てる。",
+      "eyes": "normal"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "綱の残りは足りるか。",
+      "eyes": "normal"
+    },
+    {
+      "op": "nar",
+      "text": "封鎖線のテープが乾いた風で揺れる。下から冷たい匂いが上がってくる。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "冷たい匂いだ。",
+      "eyes": "normal",
+      "mouth": "open"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "通報から三日。まだ、下で息をしているかもしれない。",
+      "eyes": "normal",
+      "mouth": "open"
+    },
+    {
+      "op": "nar",
+      "text": "岩の割れ目に挟まった先行調査員のメモ。濡れた角が丸い。"
+    },
+    {
+      "op": "nar",
+      "text": "記録『この記録が残るということは、私もまだ戻れていないのだろう』"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "戻れていない、か。",
+      "eyes": "sorrow"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "名前も書かれていない。",
+      "eyes": "sorrow"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "古い言い伝えでは、この穴は「街の底を測る秤」だと言っていたな。",
+      "eyes": "normal"
+    },
+    {
+      "op": "nar",
+      "text": "鉄杭を打ち込む音が、穴の壁に一度だけ跳ね返る。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "固定できた。",
+      "eyes": "normal",
+      "mouth": "open"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "灯りをつける。最初の60m、降りるぞ。",
+      "eyes": "normal",
+      "mouth": "open"
+    },
+    {
+      "op": "nar",
+      "text": "ロープが軋み、街の灯りが頭上の四角い空へ遠ざかる。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "……まだ、底は見えない。",
+      "eyes": "normal"
+    },
+    {
+      "op": "hide",
+      "actor": "chasm_hero"
+    },
+    {
+      "op": "bg",
+      "src": "crystal_cave",
+      "mode": "full"
+    },
+    {
+      "op": "bg",
+      "src": "crystal_cave"
+    },
+    {
+      "op": "nar",
+      "text": "第2層、130m。青白い結晶の林。落盤が帰路の目印を呑み込んでいる。"
+    },
+    {
+      "op": "show",
+      "actor": "chasm_hero",
+      "pos": "center"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "帰りの杭が埋まった。",
+      "eyes": "surprise",
+      "mouth": "open"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "ここから先は、引き返せない。",
+      "eyes": "surprise"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "……空気が動いている。塞がれた穴じゃない。",
+      "eyes": "normal"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "地形図には、この空洞はない。",
+      "eyes": "normal"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "言い伝えの「光る針の回廊」ってやつか。",
+      "eyes": "normal"
+    },
+    {
+      "op": "nar",
+      "text": "岩棚の端に、割れた懐中電灯のレンズが転がっていた。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "先行組のものだ。",
+      "eyes": "sorrow"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "急いだ跡はない……迷った跡だけがある。",
+      "eyes": "sorrow"
+    },
+    {
+      "op": "choice",
+      "options": [
+        {
+          "text": "結晶を鳴らす風の筋へ寄る",
+          "jump": "c1_wind"
+        },
+        {
+          "text": "泥に残った靴跡の向きを追う",
+          "jump": "c1_track"
+        }
+      ]
+    },
+    {
+      "op": "label",
+      "id": "c1_wind"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "風が通るなら、下へ抜ける裂け目がある。",
+      "eyes": "normal"
+    },
+    {
+      "op": "nar",
+      "text": "結晶の裂け目の奥に、布の切れ端が引っかかっていた。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "……作業着の端切れだ。下へ引かれている。",
+      "eyes": "normal",
+      "mouth": "open"
+    },
+    {
+      "op": "jump",
+      "to": "c1_merge"
+    },
+    {
+      "op": "label",
+      "id": "c1_track"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "二人分だ。歩幅が揃っている。まだ慌ててはいない。",
+      "eyes": "sorrow"
+    },
+    {
+      "op": "nar",
+      "text": "泥の縁に、折れた鉛筆の芯が落ちていた。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "メモを取りながら歩いたのか。",
+      "eyes": "normal"
+    },
+    {
+      "op": "label",
+      "id": "c1_merge"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "二人の痕跡は、まだ途切れていない。",
+      "eyes": "normal"
+    },
+    {
+      "op": "nar",
+      "text": "結晶の影から、水滴が一定の拍子で落ちてくる。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "よし、ロープを伸ばす。次は210mだ。",
+      "eyes": "normal",
+      "mouth": "open"
+    },
+    {
+      "op": "hide",
+      "actor": "chasm_hero"
+    },
+    {
+      "op": "bg",
+      "src": "lime_terraces",
+      "mode": "full"
+    },
+    {
+      "op": "bg",
+      "src": "lime_terraces"
+    },
+    {
+      "op": "nar",
+      "text": "第3層、210m。段々の石灰棚に、水量の目盛り杭が並んでいる。"
+    },
+    {
+      "op": "show",
+      "actor": "chasm_hero",
+      "pos": "left"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "測量の印は水位低下。",
+      "eyes": "normal"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "だが古い言い伝えは「皿が鳴る年は底が抜ける」。",
+      "eyes": "normal"
+    },
+    {
+      "op": "nar",
+      "text": "棚の岩陰に、ほどいたロープの繊維が束ねて置かれていた。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "自分の綱を割いたのか。",
+      "eyes": "surprise"
+    },
+    {
+      "op": "nar",
+      "text": "繊維の下に、短い走り書き。『まだ深い。繋いで行け』"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "借りるぞ。……無駄にはしない。",
+      "eyes": "sorrow"
+    },
+    {
+      "op": "nar",
+      "text": "水滴が浅い皿へ落ち、澄んだ輪が重なって消えた。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "音が揃っている。",
+      "eyes": "normal"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "この棚は、まだ耐えられる。",
+      "eyes": "normal"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "……紙に書けるような数字じゃない。",
+      "eyes": "normal"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "この冷え方は、ただの地下水じゃない。",
+      "eyes": "sorrow",
+      "mouth": "open"
+    },
+    {
+      "op": "nar",
+      "text": "段差の縁に、小さな銅貨が沈んでいた。古い町の刻印がある。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "供え物か。",
+      "eyes": "normal"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "先へ進もう。",
+      "eyes": "normal",
+      "mouth": "open"
+    },
+    {
+      "op": "hide",
+      "actor": "chasm_hero"
+    },
+    {
+      "op": "bg",
+      "src": "underground_lake",
+      "mode": "full"
+    },
+    {
+      "op": "bg",
+      "src": "underground_lake"
+    },
+    {
+      "op": "nar",
+      "text": "第4層、330m。光る菌の森の向こうに、黒い地底湖が静まり返っている。"
+    },
+    {
+      "op": "show",
+      "actor": "chasm_hero",
+      "pos": "left"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "水面が鏡のようだ。",
+      "eyes": "normal"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "風もない。",
+      "eyes": "normal"
+    },
+    {
+      "op": "nar",
+      "text": "対岸の霧に、淡く光る角を戴いた大鹿が立っていた。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "動くな。森の主だ。",
+      "eyes": "surprise"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "こちらを測っている。",
+      "eyes": "surprise"
+    },
+    {
+      "op": "nar",
+      "text": "大鹿は牙も角も向けず、音もなく闇へ退いた。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "襲う気配はない。",
+      "eyes": "normal"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "……ただ、見送ったのか。",
+      "eyes": "normal"
+    },
+    {
+      "op": "show",
+      "actor": "chasm_kikimimi",
+      "pos": "right"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_kikimimi",
+      "text": "クゥン……"
+    },
+    {
+      "op": "nar",
+      "text": "大きな耳の小さなキツネが、水際から跳ねてくる。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "お前も、あの影の番か。",
+      "eyes": "joy"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "怪我はなさそうだな。",
+      "eyes": "joy"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_kikimimi",
+      "text": "キッ、キッ！"
+    },
+    {
+      "op": "nar",
+      "text": "キキミミは耳を傾け、湖の底から昇る微かな震えを拾う。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "聞き耳、か。",
+      "eyes": "joy",
+      "mouth": "open"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "名前を付けるなら、キキミミだな。",
+      "eyes": "joy",
+      "mouth": "open"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_kikimimi",
+      "text": "キゥッ！"
+    },
+    {
+      "op": "nar",
+      "text": "水面の向こうで、石の階段がわずかに顔をのぞかせる。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "道が分かるのか。",
+      "eyes": "joy",
+      "mouth": "open"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "よし、一緒に行こう。",
+      "eyes": "joy",
+      "mouth": "open"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_kikimimi",
+      "text": "キッ。"
+    },
+    {
+      "op": "hide",
+      "actor": "chasm_hero"
+    },
+    {
+      "op": "hide",
+      "actor": "chasm_kikimimi"
+    },
+    {
+      "op": "bg",
+      "src": "empire_gate",
+      "mode": "full"
+    },
+    {
+      "op": "bg",
+      "src": "empire_gate"
+    },
+    {
+      "op": "nar",
+      "text": "第5層、480m。重いガスが溜まる窪地を避け、水面の奥に石の門が立つ。"
+    },
+    {
+      "op": "show",
+      "actor": "chasm_hero",
+      "pos": "left"
+    },
+    {
+      "op": "show",
+      "actor": "chasm_kikimimi",
+      "pos": "right"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "低い所は危ない。",
+      "eyes": "normal"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "ここにも、調査員の足跡がある。",
+      "eyes": "normal"
+    },
+    {
+      "op": "nar",
+      "text": "足跡は門の閾で消えている。門の上の石に刻字があった。"
+    },
+    {
+      "op": "nar",
+      "text": "刻字『虹のロープを持つ者だけが、最も深い一区間を越えられる』"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "虹のロープか。",
+      "eyes": "sorrow"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "俺の綱では、まだ届かない。",
+      "eyes": "sorrow"
+    },
+    {
+      "op": "nar",
+      "text": "古い言い伝えでは、この門は「閉じたままで終わらない」と語られていた。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "鍵穴も取っ手も見当たらない。",
+      "eyes": "normal"
+    },
+    {
+      "op": "nar",
+      "text": "主人公が扉を叩く。鈍い石の返事だけが響く。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "開かない。",
+      "eyes": "anger"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "外からは、無理か。",
+      "eyes": "anger"
+    },
+    {
+      "op": "hide",
+      "actor": "chasm_kikimimi"
+    },
+    {
+      "op": "nar",
+      "text": "キキミミが足もとの隙間へもぐり込む。しばらく、何も起きない。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "おい、戻れ……！",
+      "eyes": "surprise",
+      "mouth": "open"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "……聞こえるか。",
+      "eyes": "surprise"
+    },
+    {
+      "op": "nar",
+      "text": "静寂。水滴が落ちる音だけが、長い残響を引く。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "頼む。",
+      "eyes": "sorrow"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "無事でいてくれ。",
+      "eyes": "sorrow"
+    },
+    {
+      "op": "nar",
+      "text": "やがて、高い丸窓にぽつりと灯りがともった。"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "……あかり、だ。",
+      "eyes": "surprise",
+      "mouth": "open"
+    },
+    {
+      "op": "nar",
+      "text": "重たい石が軋み、門は内側からゆっくりと開いた。"
+    },
+    {
+      "op": "show",
+      "actor": "chasm_kikimimi",
+      "pos": "right"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_kikimimi",
+      "text": "キッ！"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "迎えてくれたのか。",
+      "eyes": "joy",
+      "mouth": "open"
+    },
+    {
+      "op": "say",
+      "actor": "chasm_hero",
+      "text": "行こう、キキミミ。",
+      "eyes": "joy",
+      "mouth": "open"
+    },
+    {
+      "op": "hide",
+      "actor": "chasm_hero"
+    },
+    {
+      "op": "hide",
+      "actor": "chasm_kikimimi"
+    },
+    {
+      "op": "bg",
+      "src": null
+    },
+    {
+      "op": "show",
+      "actor": "nono_jester",
+      "pos": "center"
+    },
+    {
+      "op": "say",
+      "actor": "nono_jester",
+      "text": "四百八十メートルの底で、門は外ではなく内を向いた。"
+    },
+    {
+      "op": "say",
+      "actor": "nono_jester",
+      "text": "公式の記録はここで途切れ、古井戸の噂が息を吹き返す。"
+    },
+    {
+      "op": "say",
+      "actor": "nono_jester",
+      "text": "消えた二人の行方は、まだ闇の奥。"
+    },
+    {
+      "op": "say",
+      "actor": "nono_jester",
+      "text": "続きの幕は、地底帝国の都で開きましょうぞ。"
+    },
+    {
+      "op": "hide",
+      "actor": "nono_jester"
+    },
+    {
+      "op": "end"
+    }
+  ]
+}

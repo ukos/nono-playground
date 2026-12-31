@@ -1,0 +1,571 @@
+{
+ "backgrounds": {
+  "empire_gate_closed": "bg/empire_gate_closed-2048x1152.png",
+  "layer06_approach_projector": "bg/layer06_approach_projector-2048x1152.png",
+  "layer07_empty_city": "bg/layer07_empty_city-2048x1152.png",
+  "layer08_grand_library": "bg/layer08_grand_library-2048x1152.png",
+  "layer08_remnant_village": "bg/layer08_remnant_village-2048x1152.png",
+  "layer08_treasury": "bg/layer08_treasury-2048x1152.png",
+  "layer09_imperial_forest": "bg/layer09_imperial_forest-2048x1152.png",
+  "layer10_reservoir_lake": "bg/layer10_reservoir_lake-2048x1152.png"
+ },
+ "cast": [
+  {
+   "actor": "nono_jester",
+   "costume": "default",
+   "role": "狂言回し"
+  },
+  {
+   "actor": "chasm_hero",
+   "costume": "default",
+   "role": "主人公"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "costume": "default",
+   "role": "キキミミ"
+  },
+  {
+   "actor": "chasm_remnant_elder",
+   "costume": "default",
+   "role": "遺民の長"
+  },
+  {
+   "actor": "chasm_rito",
+   "costume": "default",
+   "role": "リト"
+  }
+ ],
+ "meta": {
+  "adaptation": "moderate",
+  "format": "v3",
+  "id": "chasm-02",
+  "minutes": 25,
+  "note": "本脚本はゲームのシナリオを舞台用に再構成した翻案であり、ゲーム内の文章の転載ではない。",
+  "original": "探索ゲーム『CHASM: Subterranean Adventure』のシナリオを基にしたNONO座新作",
+  "synopsis": "帝国の門をくぐった探検家は、参道の幻灯機が映す降下の記録をたどり、誰もいない都を抜けて遺民の集落へ着く。最後の技師リトと出会い、宝物庫で虹のロープを、大図書庫で白紙のままの年代記を見つける。第9層では人工の太陽を直し、リトの初めての笑いを見た。第10層の貯水湖では、姿を見せない湖の主の気配を残して岸を渡る。",
+  "title": "地底帝国の都 ―最後の技師―"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "mode": "full",
+   "op": "bg",
+   "src": "empire_gate_closed"
+  },
+  {
+   "op": "bg",
+   "src": "empire_gate_closed"
+  },
+  {
+   "actor": "nono_jester",
+   "op": "show",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "閉ざされた門の向こうに、まだ誰も数えきれていない階が眠っている。"
+  },
+  {
+   "actor": "nono_jester",
+   "op": "say",
+   "text": "ようこそ、続きの幕へ。今宵は第6層560mから始まる。"
+  },
+  {
+   "actor": "nono_jester",
+   "op": "say",
+   "text": "帝国の都を抜け、貯水湖の岸まで。道連れは相棒が一匹。"
+  },
+  {
+   "actor": "nono_jester",
+   "op": "say",
+   "text": "では、灯りの残る方へ。最後まで黙って、見ておいで。"
+  },
+  {
+   "mode": "full",
+   "op": "bg",
+   "src": "layer06_approach_projector"
+  },
+  {
+   "op": "bg",
+   "src": "layer06_approach_projector"
+  },
+  {
+   "actor": "nono_jester",
+   "op": "hide"
+  },
+  {
+   "actor": "chasm_hero",
+   "op": "show",
+   "pos": "left"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "show",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "第6層、深さ560m。参道の石畳に乾いた硝子の匂いが残る。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "ピィル……"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "耳を伏せたな。奥の歯車が軋んでいる。柱の陰を通ろう。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "錆びた幻灯機だ。埃を払えば、何か映るかもしれない。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "チリッ……"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "お前が指した方へ橙の輪が伸びた。行列が下へ向かっている。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "二枚目は旗を畳む背中だ。逃げる列じゃない、手順書のようだ。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "クゥーイ"
+  },
+  {
+   "op": "nar",
+   "text": "シャッターが落ちて光輪が消え、三枚目の縦穴と小さな灯りだけが残る。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "sorrow",
+   "op": "say",
+   "text": "光が消えたか。映った順番だけは、手帳に控えておこう。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "ピィッ"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "合図通りだ。第7層へ、明かりを細めて降りるぞ。"
+  },
+  {
+   "mode": "full",
+   "op": "bg",
+   "src": "layer07_empty_city"
+  },
+  {
+   "op": "bg",
+   "src": "layer07_empty_city"
+  },
+  {
+   "op": "nar",
+   "text": "第7層、広い環状路。市場も工房も扉が開いたままだ。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "争った跡はないな。噴水の底には銅片が積もっている。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "チリッ。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "窓の布が揺れているか。干しっぱなしのまま出ていったんだな。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "刻みの消えた日時計まである。地下なのに律儀な都だ。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "クゥル……"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "鼻先を上げたな。油と古い紙の匂いがする。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "ピィル？"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "surprise",
+   "op": "say",
+   "text": "アーケードの奥で金属音だ。誰かがまだ手を使っている。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "影が引っ込んだな。脅かさないよう、灯りを下げて進もう。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "チリッ"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "新しい油の染みが続く。この先が第8層の集落だ。"
+  },
+  {
+   "mode": "full",
+   "op": "bg",
+   "src": "layer08_remnant_village"
+  },
+  {
+   "op": "bg",
+   "src": "layer08_remnant_village"
+  },
+  {
+   "actor": "chasm_remnant_elder",
+   "op": "show",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "第8層。配管の下の布屋根から、杖をついた長が歩み出た。"
+  },
+  {
+   "actor": "chasm_remnant_elder",
+   "eyes": "normal",
+   "op": "say",
+   "text": "……ソト、ヒト。ヒカリ、モツ。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "地上から記録を追って降りてきた。邪魔をする気はない。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "チリリ……"
+  },
+  {
+   "actor": "chasm_remnant_elder",
+   "eyes": "normal",
+   "op": "say",
+   "text": "リト。キ、テ。"
+  },
+  {
+   "actor": "chasm_remnant_elder",
+   "op": "hide"
+  },
+  {
+   "actor": "chasm_rito",
+   "op": "show",
+   "pos": "center"
+  },
+  {
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "op": "say",
+   "text": "……カッ、ト？　ソト、ナニ？"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "敵じゃない。そのスパナ、よく手入れされているな。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "ピィ、ル"
+  },
+  {
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "op": "say",
+   "text": "……キ、タ。コッチ、クル。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "案内してくれるなら、後ろをついていく。"
+  },
+  {
+   "mode": "full",
+   "op": "bg",
+   "src": "layer08_treasury"
+  },
+  {
+   "op": "bg",
+   "src": "layer08_treasury"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "ここが宝物庫か。延べ棒より、使える道具が欲しいな。"
+  },
+  {
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "op": "say",
+   "text": "ニジ、イト。キレナイ、ヤツ。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "札に120mとある。驚くほど軽いのに、深い縦穴でも届く。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "クゥー……"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "ほつれも確かめてくれたか。借りていいんだな、大事に使う。"
+  },
+  {
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "op": "say",
+   "text": "……ウン。モッ、テ。"
+  },
+  {
+   "mode": "full",
+   "op": "bg",
+   "src": "layer08_grand_library"
+  },
+  {
+   "op": "bg",
+   "src": "layer08_grand_library"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "天井まで続く大図書庫だ。帝国の記録が丸ごと残っているのか。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "チリ、チリ"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "風もないのに頁が揺れる。巻末は、全部白紙だ。"
+  },
+  {
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "op": "say",
+   "text": "シロ、カキ。ツヅキ、ナイ。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "sorrow",
+   "op": "say",
+   "text": "消されたんじゃない。白紙を見つめるうちに、みんな降りたのか。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "ピィル、ピィ"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "湿った土の匂いがする階段だ。下の階は森だな。"
+  },
+  {
+   "mode": "full",
+   "op": "bg",
+   "src": "layer09_imperial_forest"
+  },
+  {
+   "op": "bg",
+   "src": "layer09_imperial_forest"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "第9層の森だ。集光鏡が傾いて、梢が沈んでいる。"
+  },
+  {
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "op": "say",
+   "text": "ヒカリ、オチタ。ナオス、デキル。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "油を差したな。てこを貸す、合図で一緒に回そう。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "クゥーイ！"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "joy",
+   "op": "say",
+   "text": "通ったぞ。森の奥まで、昼の色が戻ってきた。"
+  },
+  {
+   "actor": "chasm_rito",
+   "eyes": "joy",
+   "op": "say",
+   "text": "……フフ。ヒカリ、キレイ。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "ピィー……"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "joy",
+   "op": "say",
+   "text": "初めて笑ったな。少し休んだら、水の音の方へ降りよう。"
+  },
+  {
+   "mode": "full",
+   "op": "bg",
+   "src": "layer10_reservoir_lake"
+  },
+  {
+   "op": "bg",
+   "src": "layer10_reservoir_lake"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "第10層の貯水湖だ。波紋が届かないほど底が深い。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "チリッ！"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "surprise",
+   "op": "say",
+   "text": "耳を伏せたな。姿は見えないが、水底がうねった。"
+  },
+  {
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "op": "say",
+   "text": "ミズチ、ネムル。サワラナイ。"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "起こさない方がいい。石橋から対岸へ渡ろう。"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "say",
+   "text": "クゥイ……"
+  },
+  {
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "op": "say",
+   "text": "堰堤の扉が見えた。向こうが第11層の縦穴だ。"
+  },
+  {
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "op": "say",
+   "text": "ツギ、フカイ。イコウ。"
+  },
+  {
+   "actor": "chasm_hero",
+   "op": "hide"
+  },
+  {
+   "actor": "chasm_kikimimi",
+   "op": "hide"
+  },
+  {
+   "actor": "chasm_rito",
+   "op": "hide"
+  },
+  {
+   "actor": "nono_jester",
+   "op": "show",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "水面が鏡に戻り、灯りの余韻だけが石橋に残る。"
+  },
+  {
+   "actor": "nono_jester",
+   "op": "say",
+   "text": "第10層まで、無事に辿り着いたね。いい笑顔も見られた。"
+  },
+  {
+   "actor": "nono_jester",
+   "op": "say",
+   "text": "けれど縦穴はまだ続く。止まった時計の刻は、次の幕で。"
+  },
+  {
+   "actor": "nono_jester",
+   "op": "say",
+   "text": "記録を閉じるのは、もう少しだけ先にしようか。"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

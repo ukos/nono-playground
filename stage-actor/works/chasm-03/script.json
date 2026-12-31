@@ -1,0 +1,728 @@
+{
+ "meta": {
+  "id": "chasm-03",
+  "title": "災厄の底 ―四時十七分―",
+  "original": "探索ゲーム『CHASM: Subterranean Adventure』のシナリオを基にしたNONO座新作",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 25,
+  "synopsis": "第11層の昇降機の縦穴から、第15層の災厄の底までを降りる。満員の下りだけが残る運行記録、異常なしを打ち続ける印字機、四時十七分の点検印、封じ手の墓所を経て、穴を塞いで眠る帝国の掘削機械の封印を楔で補強し、遺民の集落へ帰る。",
+  "note": "本脚本はゲームのシナリオを舞台用に再構成した翻案であり、ゲーム内の文章の転載ではない。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "主人公",
+   "actor": "chasm_hero",
+   "costume": "default"
+  },
+  {
+   "role": "キキミミ",
+   "actor": "chasm_kikimimi",
+   "costume": "default"
+  },
+  {
+   "role": "リト",
+   "actor": "chasm_rito",
+   "costume": "default"
+  },
+  {
+   "role": "遺民の子",
+   "actor": "chasm_remnant_child",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "layer11_elevator_shaft": "bg/layer11_elevator_shaft-2048x1152.png",
+  "layer12_seal_corridor": "bg/layer12_seal_corridor-2048x1152.png",
+  "layer13_great_cliff": "bg/layer13_great_cliff-2048x1152.png",
+  "layer14_sealers_graveyard": "bg/layer14_sealers_graveyard-2048x1152.png",
+  "layer15_abyss_bottom": "bg/layer15_abyss_bottom-2048x1152.png",
+  "layer08_remnant_village": "bg/layer08_remnant_village-2048x1152.png"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "bg",
+   "src": "layer11_elevator_shaft",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "layer11_elevator_shaft"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "十一層、八百七十メートル。ここから先は鉄の縦穴だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_kikimimi",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "レバーが動かない。俺には鍵穴すらないのか。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "この昇降機は、私にしか動かせない仕組みになっている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "コロッ"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "surprise",
+   "text": "お前、さっきより言葉が繋がっているな。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "深い層へ降りるほど、古い記録が喉を解かす。"
+  },
+  {
+   "op": "nar",
+   "text": "歯車が噛み合い、籠は闇の底へ滑り落ちる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "千メートル手前で、灯りが落ちたぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "text": "主電源が切れた。足場の下へ降りて継電器を直して。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "シュルル"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "anger",
+   "text": "くそ、油だらけの梯子か。行くしかない。"
+  },
+  {
+   "op": "nar",
+   "text": "火花が散り、足場の奥で銅線が唸る。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "右の端子を差し込んで。左はもう焼けている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "よし、繋がった。昇降機を上げられるか。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "待って、運行記録の紙片が挟まっている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "何て書いてある？"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "text": "最終日の記録は、満員の下りばかりだ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "チチッ"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "sorrow",
+   "text": "上りの欄は、どうなっている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "text": "乗客なし、とだけ印字されている。"
+  },
+  {
+   "op": "nar",
+   "text": "誰が降りて、誰が戻らなかったのかは語られない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "降り切るぞ。もう引き返す記録はない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "縦穴の底で、古い鉄の息づかいだけが待っていた。"
+  },
+  {
+   "op": "bg",
+   "src": "layer12_seal_corridor",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "layer12_seal_corridor"
+  },
+  {
+   "op": "nar",
+   "text": "千百二十メートル、封印の回廊。片手では扉が泣く。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "重いな。一人じゃ蝶番すら軋まない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "この扉は二人一組でしか通れない。歩調を合わせて。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "ポワン"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "surprise",
+   "text": "お前、完全に普通の日本語で話すんだな。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "以前は言葉の枠が足りなかっただけ。今は届く。"
+  },
+  {
+   "op": "nar",
+   "text": "二つの掌が同時に溝へ沈み、鎖が外れる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "奥に監視室がある。まだ何か動いているぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "text": "印字機だ。何百年も止まらずに紙を吐き出している。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "カサッ"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "文字は……全部同じか。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "text": "異常なし、異常なし、と繰り返すばかりだ。"
+  },
+  {
+   "op": "nar",
+   "text": "壁が崩れても、床が裂けても、機械は嘘を綴る。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "anger",
+   "text": "誰も見ていないのに、誰を安心させるんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "番人の役目は、事実より静けさを守ることだから。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "先へ進むぞ。回廊の向こうに風が落ちている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "異常なしの紙テープが、回廊の床を白く埋めていた。"
+  },
+  {
+   "op": "bg",
+   "src": "layer13_great_cliff",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "layer13_great_cliff"
+  },
+  {
+   "op": "nar",
+   "text": "関門の大断崖。虹のロープが闇に一本、張られている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "色が滲んでいるな。これを二人で降りるのか。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "八十メートルある。互いの命綱を離さないで。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "ヒュイ"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "よし、掛け金を確認した。降下を始める。"
+  },
+  {
+   "op": "nar",
+   "text": "岩肌に刻まれた日付が、帯のように連なる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "毎日の点検記録だ。欠けた日が見当たらない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "surprise",
+   "text": "待て、一番下の印だけ、横に時刻が彫ってある。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "コツン"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "text": "四時十七分。そこだけ刃が深く入っている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "それより先の刻みはないのか。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "ない。その時刻で、点検の帳簿が閉じられた。"
+  },
+  {
+   "op": "nar",
+   "text": "風は吹かず、ロープの震えだけが耳に残る。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "あと少しで棚場だ。足を滑らせるな。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "八十メートルの宙吊りで、時計の針だけが息を止めていた。"
+  },
+  {
+   "op": "bg",
+   "src": "layer14_sealers_graveyard",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "layer14_sealers_graveyard"
+  },
+  {
+   "op": "nar",
+   "text": "千二百九十メートル、封じ手の墓所。名なしの石が並ぶ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "sorrow",
+   "text": "どの墓石にも、同じ日付が刻まれているな。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "text": "同じ日に役目を終えた者たちの列だから。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "ウゥン"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "奥の始祖の墓だ。鉄の工具が三つ掛かっている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "surprise",
+   "text": "私の腰に下げている工具と、同じ形だ。"
+  },
+  {
+   "op": "nar",
+   "text": "岩盤の奥から、イワバンの気配だけが重く沈む。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "姿は見えないが、見られているのは確かだ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "返す番が来た。これをひとつ外して掛ける。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "カチャ"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "お前の手元が欠けても、支えは足りるか。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "joy",
+   "text": "ええ。ここに預けることで、形が揃う。"
+  },
+  {
+   "op": "nar",
+   "text": "気配は唸らず、ただ石の重さだけが応える。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "最下層への道が開いた。降りよう。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "腰の軽くなった分だけ、墓所の空気は澄んで見えた。"
+  },
+  {
+   "op": "bg",
+   "src": "layer15_abyss_bottom",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "layer15_abyss_bottom"
+  },
+  {
+   "op": "nar",
+   "text": "千三百五十メートル、災厄の底。巨大な鉄が横たわる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "surprise",
+   "text": "掘削機械か……穴を塞いだまま眠っている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "text": "帝国の機械よ。掘り抜くために来て、蓋になった。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "ゴロゴ"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "錆びてはいるが、骨格はまだ折れていない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "ここへ辿り着くまで、この姿は一度も現れなかった。"
+  },
+  {
+   "op": "nar",
+   "text": "歯車の溝に積もった埃が、長い歳月を測る。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "補強材は揃っている。四つの継目に運ぶぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "帝国の巨体は穴を塞いだまま、深い眠りの底にあった。"
+  },
+  {
+   "op": "nar",
+   "text": "四か所に補強材を据え、楔を打ち込む刻限だ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "anger",
+   "text": "一箇所目、打つ。緩みは許さない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "二箇所目も噛み合った。鉄が応えている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "ガンッ"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "三箇所目、よし。残りは最後の一本だ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "四箇所目、固定完了。封印は前より固い。"
+  },
+  {
+   "op": "nar",
+   "text": "鉄の響きが収まり、冷たい静寂が戻る。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "お前、機械の腹に手を当ててどうした。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "text": "……（聞き取れない一言）……"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "スゥー"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "風向きが変わったな。上へ戻れる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "……帰ろう。"
+  },
+  {
+   "op": "bg",
+   "src": "layer08_remnant_village",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "layer08_remnant_village"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_kikimimi"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "遺民の集落。空はまだ、夜明け前の群青だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "joy",
+   "text": "冷たい空気だが、地上はやっぱり広いな。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "あの子の足音が聞こえる。"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_remnant_child",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_remnant_child",
+   "eyes": "joy",
+   "text": "……おか、えり！"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "joy",
+   "text": "ただいま。ちゃんと覚えていてくれたんだね。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "joy",
+   "text": "お前が教えた言葉が、ここで待っていたのか。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_remnant_child"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "夜明け前の空に、小さな灯りがひとつ増えた。"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

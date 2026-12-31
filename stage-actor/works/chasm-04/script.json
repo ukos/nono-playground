@@ -1,0 +1,935 @@
+{
+ "meta": {
+  "id": "chasm-04",
+  "title": "世界陥没 ―四時十八分―",
+  "original": "探索ゲーム『CHASM: Subterranean Adventure』のシナリオを基にしたNONO座新作",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 25,
+  "synopsis": "世界各地で陥没が同時発生し、本部の地図の上に眠る巨大な姿が浮かび上がる。主人公たちは7か所へ降り、公式の記録と土地の伝承の食い違いを確かめていく。左手ではホワイトと衝突し、心臓の地底湖で拍を聞き、第15層では止まっていた時計が四時十八分へ動き出す。",
+  "note": "本脚本はゲームのシナリオを舞台用に再構成した翻案であり、ゲーム内の文章の転載ではない。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "連絡係",
+   "actor": "chasm_liaison",
+   "costume": "default"
+  },
+  {
+   "role": "主人公",
+   "actor": "chasm_hero",
+   "costume": "default"
+  },
+  {
+   "role": "リト",
+   "actor": "chasm_rito",
+   "costume": "default"
+  },
+  {
+   "role": "キキミミ",
+   "actor": "chasm_kikimimi",
+   "costume": "default"
+  },
+  {
+   "role": "ホワイト",
+   "actor": "chasm_white",
+   "costume": "default"
+  },
+  {
+   "role": "遺民の子",
+   "actor": "chasm_remnant_child",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "hq_map_room": "bg/hq_map_room-2048x1152.png",
+  "tail2_closed_mine": "bg/tail2_closed_mine-2048x1152.png",
+  "left_knee_canal_field": "bg/left_knee_canal_field-2048x1152.png",
+  "right_hand_subway_site": "bg/right_hand_subway_site-2048x1152.png",
+  "right_shoulder_factory_town": "bg/right_shoulder_factory_town-2048x1152.png",
+  "waist_dry_oilfield": "bg/waist_dry_oilfield-2048x1152.png",
+  "left_hand_sea_city": "bg/left_hand_sea_city-2048x1152.png",
+  "heart_wasteland_rig": "bg/heart_wasteland_rig-2048x1152.png",
+  "subterranean_lake_dark": "bg/subterranean_lake_dark-2048x1152.png",
+  "layer08_remnant_village": "bg/layer08_remnant_village-2048x1152.png",
+  "layer15_clock_machine": "bg/layer15_clock_machine-2048x1152.png",
+  "dawn_hole_rim": "bg/dawn_hole_rim-2048x1152.png"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "bg",
+   "src": "hq_map_room",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "hq_map_room"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "幕が開く。地図の上で、止まっていた針が刻みを試す。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_liaison",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_liaison",
+   "eyes": "normal",
+   "text": "各地で陥没が同時発生。記録を線で結んでいます。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "ただの穴じゃない。輪郭が、ひとつの形を描いてる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "息をしてるみたい。……まだ、名前はつけられない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_liaison",
+   "text": "本部も呼び名を決めていません。まずは現場へ。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_liaison"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "bg",
+   "src": "tail2_closed_mine",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "tail2_closed_mine"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_kikimimi",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "閉山した鉱山の奥。台帳には崩落歴なしとある。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "けれど古い言い伝えは、尾の先が跳ねると書いてる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "ぴるる"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "text": "公式の紙と土地の記憶が、ここで食い違っている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "坑道図では行き止まりなのに、風は尾の奥へ抜ける。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "text": "記録の空白を、古文書が先に埋めていたわけだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_kikimimi"
+  },
+  {
+   "op": "bg",
+   "src": "left_knee_canal_field",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "left_knee_canal_field"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "text": "水路のそばの畑が落ちてる。ポンプが空を切るよ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "農業用水を汲み上げても、水位が追いつかない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "土の奥で、冷たい水が別の道へ引かれてる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "text": "治水調書は枯渇を否定するが、膝元の碑は涸れを告げる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "水が逃げたあとに、古い堰の石組みだけが残ってた。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "bg",
+   "src": "right_hand_subway_site",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "right_hand_subway_site"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_kikimimi",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "surprise",
+   "text": "地下鉄の工事現場まで裂けたか。鉄骨が歪んでる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "きゅいっ"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "掘っていた向こうに、最初から空洞があったんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "text": "試掘ログは均質岩盤だ。だが手形塚の伝承は違う。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "掌を置くなと戒めた場所を、図面が跨いでしまった。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_kikimimi"
+  },
+  {
+   "op": "bg",
+   "src": "right_shoulder_factory_town",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "right_shoulder_factory_town"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_liaison",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_liaison",
+   "eyes": "sorrow",
+   "text": "古い工場の町も沈みました。本部の電文が届いています。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "右肩の位置で止まった。記録は増え続けている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_liaison",
+   "text": "「測れるのは位置だけ。意味はまだない」と。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "言葉が追いつかないまま、次の場所へ行くんだね。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "text": "地盤沈下簿は操業振動のせいにするが、煙突は傾かない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_liaison",
+   "text": "語り部は肩荷が重いとだけ残し、原因は伏せています。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_liaison"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "bg",
+   "src": "waist_dry_oilfield",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "waist_dry_oilfield"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_kikimimi",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "乾いた油田の底へ降りた。錆びた管が鳴っている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "ちりん"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "一定の刻みで微動が来る。荒れてはいない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "text": "腰のあたりで、重さを預け直しているようだ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "採掘終了の調書は空虚と言うのに、管は脈を打つ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "text": "帯を締める歌のとおり、ここが折り返しの軸だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_kikimimi"
+  },
+  {
+   "op": "bg",
+   "src": "left_hand_sea_city",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "left_hand_sea_city"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_white",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_white",
+   "eyes": "anger",
+   "text": "掘って確かめるのが、科学だ。下がれ、素人が。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "待て、地層が持たない！　崩落が始まる！"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_white",
+   "eyes": "surprise",
+   "text": "くそっ、掘削の刃が岩盤に食い込んで抜けない！"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_kikimimi",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "ふわり"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "text": "こっちだ、みんなで柄を押さえる。引き抜くぞ！"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_white",
+   "eyes": "normal",
+   "text": "考えは変えない。――だが、借りは返す。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_white"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_kikimimi"
+  },
+  {
+   "op": "bg",
+   "src": "heart_wasteland_rig",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "heart_wasteland_rig"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_white",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_white",
+   "eyes": "sorrow",
+   "text": "工事も井戸もない荒野に、穴だけが開いている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_white",
+   "text": "会社は、ここを掘れと言ってきた。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "あんたの会社の掘削機が、もう据えられているな。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_white",
+   "text": "ここでは回さない。確かめてきてくれ。――触れずに、だ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "わかった。音だけで、帰ってくるよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_white"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "bg",
+   "src": "subterranean_lake_dark",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "subterranean_lake_dark"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_kikimimi",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "closed",
+   "text": "地底湖だ。灯りを消して、水面の揺れを待つ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "赤い光が、二つ打っては休む。……また二つ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "とんとん"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "text": "四回のあと、一度拍が来ない。息を殺せ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "surprise",
+   "text": "待ってた。……戻ってきた。前より、ずっとゆっくり。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "text": "触れてはいない。見たことだけを持ち帰ろう。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_kikimimi"
+  },
+  {
+   "op": "bg",
+   "src": "heart_wasteland_rig",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "heart_wasteland_rig"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_white",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_white",
+   "eyes": "normal",
+   "text": "機械の鍵だ。持っていけ。これで、ここは、だれも掘れん"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "重いな。記録とあわせて、次の場所へ預ける。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_white"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "bg",
+   "src": "hq_map_room",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "hq_map_room"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_liaison",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_liaison",
+   "eyes": "surprise",
+   "text": "心臓に灯りがつきました。地図の姿が完成しています。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "それでも、名指しはしない。まだ早い。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_liaison",
+   "eyes": "normal",
+   "text": "原因の欄は空けておきます。書ける日が来るまで。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_liaison"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "bg",
+   "src": "layer08_remnant_village",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "layer08_remnant_village"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_remnant_child",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_remnant_child",
+   "eyes": "joy",
+   "text": "おかえり！"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "joy",
+   "text": "ただいま。最初の穴まで、やっと帰ってきた。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_remnant_child"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "normal",
+   "text": "この先で、記録紙と鍵を機械の前に置くんだね。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "bg",
+   "src": "layer15_clock_machine",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "layer15_clock_machine"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_kikimimi",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "記録紙と鍵を置いた。針が三四一七で止まっている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_kikimimi",
+   "text": "すーっ"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "surprise",
+   "text": "三四一八へ進んだ！　都じゅうの時計が動きだす！"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_kikimimi"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "eyes": "sorrow",
+   "text": "わたし、ここに、のこる。下で、聞いてる。だから……上で、聞いてて。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "text": "虹のロープは、あんたが預かってくれ。必ず聞く。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "bg",
+   "src": "dawn_hole_rim",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "dawn_hole_rim"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_hero",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_hero",
+   "eyes": "normal",
+   "text": "夜明け前だ。下から届く音を、取りこぼさない。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_hero"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_white",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_white",
+   "eyes": "normal",
+   "text": "確かめるのが、科学だ。いまも、そう思っている。……確かめた。だから、掘らん"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_white"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "掘らず、触れず、確かめて帰る。幕はここで下りる。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}
