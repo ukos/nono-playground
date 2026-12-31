@@ -1,0 +1,672 @@
+{
+ "meta": {
+  "id": "loom-01",
+  "title": "天の根を登る ―雲の上の観測点―",
+  "original": "高所探索ゲーム『LOOM: Above the Roots』のシナリオを基にしたNONO座新作",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 13,
+  "synopsis": "地底に残ったリトが預かった虹のロープを携え、観測者のユイ、高所案内人のnonoと天の根を登る。響きの杭、風張りの帆、影写しの鏡を記録しながら、第10層「雲の上の観測点」で地底の拍との同期を見届ける。",
+  "note": "本脚本はゲームのシナリオを舞台用に再構成した翻案であり、ゲーム内の文章の転載ではない。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "リト",
+   "actor": "chasm_rito",
+   "costume": "default"
+  },
+  {
+   "role": "ユイ",
+   "actor": "loom_yui",
+   "costume": "default"
+  },
+  {
+   "role": "nono",
+   "actor": "nono",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "layer01_observation_ruins": "bg/layer01_observation_ruins-2048x1152.png",
+  "layer02_foggy_ridge": "bg/layer02_foggy_ridge-2048x1152.png",
+  "layer03_ice_terraces": "bg/layer03_ice_terraces-2048x1152.png",
+  "layer04_root_corridor": "bg/layer04_root_corridor-2048x1152.png",
+  "layer05_bark_wall": "bg/layer05_bark_wall-2048x1152.png",
+  "layer06_hollow": "bg/layer06_hollow-2048x1152.png",
+  "layer07_branch_crown": "bg/layer07_branch_crown-2048x1152.png",
+  "layer08_frost_crown": "bg/layer08_frost_crown-2048x1152.png",
+  "layer09_knot_trunk": "bg/layer09_knot_trunk-2048x1152.png",
+  "layer10_cloud_observatory": "bg/layer10_cloud_observatory-2048x1152.png"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "bg",
+   "src": "layer01_observation_ruins",
+   "mode": "full"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "下りる旅があれば、登る旅もある。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "奈落の底、暗闇と圧、果てなき眠りへと沈んでいったのが『CHASM』の記憶なら……"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "今度の旅は、光と風、果てなき広がりへと這い上がる『LOOM』の記憶。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "天を衝く巨大な幹、絡み合う無数の根――人はそれを『天の根（あまのね）』と呼んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "手元に残されたのは、かつて第15層の記録装置と同期していたという、上方の観測点を示す古い図面。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして、地底から託された一本の、五色の綱。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "壊さず、ただ記録して帰る。それが、彼女たちの登攀（とうはん）の掟だ"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "loom_yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "高度、標高ゼロ基準点。麓の観測跡。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "図面の整合率、良好。落差、勾配、これより上は未踏の垂直圏。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……リト、ロープの具合は？"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "問題ない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "地底から持ち帰った『虹のロープ』、120メートル。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "張りも繊維の粘りも生きてる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "……これが本当に、天の根の上まで届くのか、確かめに来た",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "風が呼んでる！"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "下の風とは違う、乾いて、ぐんぐん上へ引き上げる風。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "足場は土から根っこへ、根っこから雲へ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "案内するよ、しっかりついてきて！"
+  },
+  {
+   "op": "bg",
+   "src": "layer02_foggy_ridge",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "第1層、傾斜42度。露岩帯終わり。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……ここから第2層『霧の岩稜』。視界5メートル以下。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "足元、濡れた木の根と割れ石。リト、ピッチを落として"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "了解。ピトンを打つ隙間がない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "根が岩を噛み砕いてる……まるで生きている巨大な壁だ",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "こっち！ 霧の切れ目、風の通り道がある。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "風の匂いを嗅いで。冷たい水と、氷の匂い！"
+  },
+  {
+   "op": "bg",
+   "src": "layer03_ice_terraces",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "高度急上昇、第3層。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……なんだ、この氷の棚。根の窪みに氷が段々に張り付いている",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "待って。この氷の奥……埋まっているものがある。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "杭？ ……いや、ただの杭じゃない"
+  },
+  {
+   "op": "nar",
+   "text": "リトが氷を削り、古びた金属製の遺物を取り出す。低い共鳴音が響いた。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "これ……叩くと響きが消えない。",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "『響きの杭（ひびきのくい）』……？"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "誰が何のために残したのかは分からない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "でも、この根の震えを測るためのものか、それとも……",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "記録するわ。第3層、氷の棚田。特殊な共鳴杭を発見。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "重量約2.4キロ、素材不明。現状のまま、記録。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……先を急ぎましょう"
+  },
+  {
+   "op": "bg",
+   "src": "layer04_root_corridor",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "ルートが二つに割れてる！"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "右は行き止まりの裂け目、左は崩れた根の空洞！"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "いいえ、よく見て。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "両方の高度と張力が連動している。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "右の支点を固定すれば、左の道が開く仕掛けよ。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "リト、そっちの滑車を！",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "任せて！ ユイ、私が右の支点に入る。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "そっちは左のルートの安全確認を！"
+  },
+  {
+   "op": "nar",
+   "text": "重い仕掛け音が響き、下手の足場がせり上がる。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "開いた！ 接続完了、リト、こっちへ！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "よし、分岐突破！ 登るよ！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "bg",
+   "src": "layer05_bark_wall",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "うわっ！ 風が吹き上がってくる！ 身体が持っていかれる！"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "この縦壁、風がまともにぶつかってる！ 進めない！",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "あそこ！ 岩の隙間に、折り畳まれたような布地……",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "いや、薄い金属の膜がある！"
+  },
+  {
+   "op": "nar",
+   "text": "リトが遺物を広げると、風を受け流す翼のような帆が現れる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "『風張りの帆』……！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "風を遮るんじゃない、気流の向きを逃がして、上への揚力に変える構造だ。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "誰がこんなものを……"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "それ、貸して！ 風をいなせる！ 私が先頭を行くよ！"
+  },
+  {
+   "op": "bg",
+   "src": "layer06_hollow",
+   "mode": "full"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "loom_yui"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "第6層、虚の空洞。音が消え、ただ己の息づかいだけが響く。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして第7層、枝渡りの冠。光と影が織りなす迷宮。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "片方が影に入れば、もう片方の道が消える。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そこにあったのは、光を曲げる一枚の遺物――"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "layer07_branch_crown",
+   "mode": "full"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "loom_yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "リト！ 足場が見えない！ 影が深すぎて勾配が測れない！",
+   "eyes": "sorrow",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "ここに妙な鏡がある！"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "凹凸があって、光を特定の方角に反射してる……『影写しの鏡』。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "ユイ、そっちの反射板を狙って光を当てる！"
+  },
+  {
+   "op": "nar",
+   "text": "鏡の角度が合うと、一条の光の帯がユイの足元を照らす。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "見えた！ 枝の渡り、安全。nono、ロープを中継して！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "オッケー！ 渡れるよ、二人とも！"
+  },
+  {
+   "op": "bg",
+   "src": "layer08_frost_crown",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "高度急上昇。手足が凍える……。第8層、霜の樹冠。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "第9層、結び目の幹。"
+  },
+  {
+   "op": "bg",
+   "src": "layer09_knot_trunk",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……見て、すべての根がここで一つにねじれ合っている。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "天の根の、本当の『首』よ"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "ここを越えれば、雲の上だ。虹のロープ、残り30メートル。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "地底の底で預かったこの糸が、天の光に届く",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "光だ！ 雲が切れるよ！"
+  },
+  {
+   "op": "bg",
+   "src": "layer10_cloud_observatory",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "ここが……第10層。雲の上の観測点。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "麓から標高差、図面と完全に一致。落差ゼロ地点の同期開始",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "4つの遺物……。壊さない。奪わない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "ただ、ここに並べて、記録するだけ",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "遺物が並ぶと、台座から澄んだ共鳴音が響き、光の脈動が下方へ伝わっていく。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "……同期した。地底の、あの時計の拍と、天の根の鼓動が。",
+   "eyes": "closed",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "四時十八分。あの時の余韻が、今、ここにつながった"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "世界って、こんなに広かったんだね。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "上にも、下にも、風がずっと回ってる"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "第10層、観測完了。同期確認。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……さあ、記録を持って帰りましょう。私たちの足で",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "うん。帰ろう。私たちの場所へ",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "loom_yui"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "天の根を登る旅、第1章の結び。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "だが、糸はまだ終わらない。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "雲の上には、さらに高い空が待っているのだから"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

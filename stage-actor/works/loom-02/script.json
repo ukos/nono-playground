@@ -1,0 +1,450 @@
+{
+ "meta": {
+  "id": "loom-02",
+  "title": "返し糸 ―五色の綱―",
+  "original": "高所探索ゲーム『LOOM: Above the Roots』のシナリオを基にしたNONO座新作",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 10,
+  "synopsis": "雲海の上、五色の綱の色を一色ずつ天の根へ還す「返し糸」の旅。空の織り場で五色が空から麓まで一本につながり、ユイは手帳に数字ではなく空の絵を描く。リトは残った30メートルの綱を自分の手で結び直す。",
+  "note": "本脚本はゲームのシナリオを舞台用に再構成した翻案であり、ゲーム内の文章の転載ではない。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "リト",
+   "actor": "chasm_rito",
+   "costume": "default"
+  },
+  {
+   "role": "ユイ",
+   "actor": "loom_yui",
+   "costume": "default"
+  },
+  {
+   "role": "nono",
+   "actor": "nono",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "layer11_root_underside": "bg/layer11_root_underside-2048x1152.png",
+  "layer12_floating_isles": "bg/layer12_floating_isles-2048x1152.png",
+  "layer13_cloud_river": "bg/layer13_cloud_river-2048x1152.png",
+  "layer14_calm_garden": "bg/layer14_calm_garden-2048x1152.png",
+  "layer15_sky_weaving": "bg/layer15_sky_weaving-2048x1152.png"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "bg",
+   "src": "layer11_root_underside",
+   "mode": "full"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "返し忘れた糸は、夜ごと上を向く。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "地底から借りた五色の綱、虹のロープ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "一本の糸が天へ登るとき、それはただ進むのではなく、『返していく』旅なのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "赤、青、黄、緑、紫。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "一色ずつ、天の根の深みに色を還す。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "残された距離は、あとわずか。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "空の織り場を目指して、返し糸の旅が始まる"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "loom_yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "高度、雲海の上。第11層。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……足元を見て。大地が、もう見えない。",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "下が、全部、空。ただの空白"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "怖いか、ユイ"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……計測値が大きすぎて、震えるわ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "でも、ロープの張力は安定している。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "赤の糸……ここで一本、アンカーに結びつけて固定した。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "まずは赤を『返した』わね",
+   "eyes": "joy"
+  },
+  {
+   "op": "bg",
+   "src": "layer12_floating_isles",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "こっち！ 浮き島が並んでる！"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "根っこがちぎれて、雲に浮いてるみたい。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "風が四方から吹いてる。青の風、冷たい風！"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "青の糸をここへ。浮き島の中継点に結ぶ。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "これで二色目……。糸が風に馴染んでいく",
+   "eyes": "closed"
+  },
+  {
+   "op": "bg",
+   "src": "layer13_cloud_river",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "第13層、雲の川！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "急流のような霧の塊が横切ってる！",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "視界ゼロ、勾配測定不能！"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "私の手を掴んで！ 風の道が見える。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "ここは黄色の光が差す場所。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "雲の底をくぐり抜ければ……！"
+  },
+  {
+   "op": "bg",
+   "src": "layer14_calm_garden",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……静か。風が止まった。第14層『凪の庭』。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "根の窪みに、緑の苔と小さな高山植物が群生している。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "天の根の最上部に、こんな穏やかな場所があるなんて",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "緑の糸をここに。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "……これで四色。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "残るは、紫の一色だけ",
+   "eyes": "closed"
+  },
+  {
+   "op": "bg",
+   "src": "layer15_sky_weaving",
+   "mode": "full"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "loom_yui"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "第15層。人はここを『空の織り場』と呼んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "かつて地底の観測装置と同期していた、天空の極点。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "五色の綱が、ついにそのすべての色を還す場所"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "loom_yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "紫が通る。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "……これで、五つの色は空から麓まで、一本に繋がった",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "五色の淡い光の筋が、天から地へと流れるように輝いた。"
+  },
+  {
+   "op": "nar",
+   "text": "ユイは手帳を開き、鉛筆を構えたまま、手を止める。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……もう、数字はいらないわ",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "ユイは手帳の最後の頁に、数字ではなく空と雲の輪郭を描く。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "聞こえる。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "風が、全部の色を連れて、下へ降りていく"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "リト？ 何をしてるの？"
+  },
+  {
+   "op": "nar",
+   "text": "リトは岩の上に座り、残った綱の端を自分の手で結び直している。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "残った30メートル。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "今度は、誰かから預かったんじゃない。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "自分の手で、結び直した。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "……今度は、自分で編んだ",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "うん。私たちの糸だね。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "登って、返して、新しく結んだ糸"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "loom_yui"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "壊さず、記録して帰る。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "五色の綱は天の根に還り、3人の手には新しい結び目が残った。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "だが、物語はまだ終わらない。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "天の根のさらに先――"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "かつて、誰かが登った足跡が、そこには残されていたのだから"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "meta": {
+  "id": "loom-03",
+  "title": "最初の結び目 ―続きは、次の人のだ―",
+  "original": "高所探索ゲーム『LOOM: Above the Roots』のシナリオを基にしたNONO座新作",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 12,
+  "synopsis": "先に登った「誰か」の足跡――古いピトンの跡、道標のケルン――を追って第23層「最初の結び目」へ。三つの石の上には、端を止めないまま置かれた編みかけの綱があった。リトは自分たちで編んだ綱を結ばずに重ね、「続きは、次の人のだ」と残して帰る。",
+  "note": "本脚本はゲームのシナリオを舞台用に再構成した翻案であり、ゲーム内の文章の転載ではない。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "リト",
+   "actor": "chasm_rito",
+   "costume": "default"
+  },
+  {
+   "role": "ユイ",
+   "actor": "loom_yui",
+   "costume": "default"
+  },
+  {
+   "role": "nono",
+   "actor": "nono",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "layer16_water_mirror": "bg/layer16_water_mirror-2048x1152.png",
+  "layer17_red_roof_ridge": "bg/layer17_red_roof_ridge-2048x1152.png",
+  "layer18_brocade_curl": "bg/layer18_brocade_curl-2048x1152.png",
+  "layer19_winter_blade": "bg/layer19_winter_blade-2048x1152.png",
+  "layer20_red_rim": "bg/layer20_red_rim-2048x1152.png",
+  "layer21_shadow_crossing": "bg/layer21_shadow_crossing-2048x1152.png",
+  "layer22_cloud_table_wall": "bg/layer22_cloud_table_wall-2048x1152.png",
+  "layer23_first_knot": "bg/layer23_first_knot-2048x1152.png"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "bg",
+   "src": "layer16_water_mirror",
+   "mode": "full"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "薄い虹は、麓で終わっていなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "残された綱は、色のない30メートル。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "第15層のその先、雲のさらに高みに、まだ根は続いていた。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そしてそこには……"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『見て、写して、持ち帰った人』がいた。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "名前も、顔も、誰も知らない。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "けれど確かに、先にここを歩んだ『誰か』の痕跡がある。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "その足跡を追って、最後の登攀が始まる"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "loom_yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "第16層、水鏡の里。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "岩の窪みに溜まった水が、空を鏡のように映している。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……あそこを見て。岩肌に、古いピトンの跡。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "私たちのものではない。ずっと昔に打たれたもの"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "道具の削り跡が古い。技師の仕事だ。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "……やっぱり、いたんだ。先にここを登った人が",
+   "eyes": "closed"
+  },
+  {
+   "op": "bg",
+   "src": "layer17_red_roof_ridge",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "第17層、赤い屋根の稜線！"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "赤い地層が、まるで建物の屋根みたいに連なってる！"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "そこを越えると……第18層、錦のカール！"
+  },
+  {
+   "op": "bg",
+   "src": "layer18_brocade_curl",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "なんて色彩……。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "高度はすでに人間の限界に近い。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "なのに、この豊かさは何だろう。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "前任者も、この景色を見たのね。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "ただ見て、写して、何も壊さずに持ち帰った"
+  },
+  {
+   "op": "bg",
+   "src": "layer19_winter_blade",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "第19層、冬の大刃！",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "風が刃物みたいに凍りついてる！"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "ロープを二重に固定して！",
+   "mouth": "open"
+  },
+  {
+   "op": "bg",
+   "src": "layer20_red_rim",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "第20層、赤い縁（ふち）！"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "ここから先は足場が極端に細い。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……待って、あの岩陰に、石積みのケルン（道標）がある！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "bg",
+   "src": "layer21_shadow_crossing",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "あっちにも！ 第21層『影の渡し』！"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "影が伸びる方向に、石が三つ、並べてある！"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "道標を残してくれたんだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "顔も名前も知らないけれど、"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "『ここを通れ』って、次の人のために",
+   "mouth": "open"
+  },
+  {
+   "op": "bg",
+   "src": "layer22_cloud_table_wall",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "第22層、雲の卓の壁。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "ここが最後の垂直壁。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "落差、計測不能。ただ上へ登るのみ！",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "行くよ。最後のピッチだ！",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "風が上へ押してくれる！"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "登れ、登れ、天のてっぺんへ！"
+  },
+  {
+   "op": "bg",
+   "src": "layer23_first_knot",
+   "mode": "full"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "第23層。……『最初の結び目』。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "高度、天の根の最頂部。"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……終わった。ここが、天のてっぺん",
+   "eyes": "closed",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "見て。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "編みかけの綱が、ここに置いてある。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "端を止めずに……ただ、置かれている",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "結んでないんだね。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "途中で、そのまま"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "……そうか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "ここで終わりにするんじゃなくて、"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "次に登る誰かのために、残していったんだ",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "リトは自分が編み直した30メートルの綱を、結び目を固定せず、前任者の綱の隣にそっと重ねて置く。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "続きは、次の人のだ",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "ええ。私たちはここまで。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "loom_yui",
+   "text": "見て、写して、記録して……帰る"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "次の人が来たら、風がまた教えてくれるよ"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "loom_yui"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "壊さず、記録して帰る。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "地底の底から、天の根のてっぺんまで。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "人は登り、人は記録し、そして帰っていく。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "残された綱は、未完のまま、次の誰かを待っている。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "旅は終わる。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "けれど、記録は次の人へ渡る。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『LOOM: Above the Roots』――"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "続きは、いつか、あなたの手で"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}
