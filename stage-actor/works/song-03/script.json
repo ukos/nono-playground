@@ -1,0 +1,777 @@
+{
+ "meta": {
+  "id": "song-03",
+  "title": "三つの歌 ― 対岸を待つ鉄橋",
+  "original": "アドベンチャーRPG『SONG OF THREE: The Forgotten Voice』のシナリオを基にしたNONO座新作",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 11,
+  "synopsis": "トランペットのユーマは、錆びた鉄橋の橋守ヨシキ、荷揚げ場の跡の倉庫番アヤメ、高原の風車村の羊飼いソラと出会う。対岸へ送る呼び唄と、尾根の向こうへ返す返し唄。三人の止まった唄が、待つことと返すことの形を取り戻していく。ゲンとカナが支える、ユーマルートの物語。",
+  "note": "本脚本はゲームのシナリオを舞台用に再構成した翻案であり、ゲーム内の文章の転載ではない。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "ユーマ",
+   "actor": "song_yuma",
+   "costume": "default"
+  },
+  {
+   "role": "ゲン",
+   "actor": "song_gen",
+   "costume": "default"
+  },
+  {
+   "role": "カナ",
+   "actor": "song_kana",
+   "costume": "default"
+  },
+  {
+   "role": "ヨシキ",
+   "actor": "song_yoshiki",
+   "costume": "default"
+  },
+  {
+   "role": "アヤメ",
+   "actor": "song_ayame",
+   "costume": "default"
+  },
+  {
+   "role": "ソラ",
+   "actor": "song_sora",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "song03_rust_bridge": "bg/song03_rust_bridge-2048x1152.png",
+  "song03_quay_ruins": "bg/song03_quay_ruins-2048x1152.png",
+  "song03_ridge_wind": "bg/song03_ridge_wind-2048x1152.png",
+  "song03_valley_dusk": "bg/song03_valley_dusk-2048x1152.png"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "bg",
+   "src": "song03_rust_bridge",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song03_rust_bridge"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "鉄桁の向こうへ投げた呼び唄が、まだ返事を持たずに谷風へ溶けている。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_yoshiki",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_yoshiki",
+   "text": "俺の唄は対岸へ送る呼び唄だ。向こうから返ってくるまで、ここで待つしかねえ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "赤錆のランタンは灯っているのに、なぜあの夜に返事が消えたのかは分からない。"
+  },
+  {
+   "op": "show",
+   "actor": "song_gen",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "拍子木で間を取っても、対岸の合いの手が届かなきゃ片道切符だ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yoshiki",
+   "text": "昔は息を伸ばして呼べば、すぐに岩影から同じ節が跳ね返ってきた。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "急がずに一拍置いてみよう。俺も桁の端で耳を澄ます。"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "よし、俺のブロックで待ちの拍を刻む。声が散らばらないようにな。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yoshiki",
+   "text": "おーい、そっちは聞こえるか……っ！　いま、向こうの灯りが揺れたぞ！",
+   "eyes": "normal",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "返事が返ってきた。待っただけの重みがこの鉄橋に落ちたな。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "呼び唄は繋がった。次は荷降ろしの跡へ下りるぞ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yoshiki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_gen"
+  },
+  {
+   "op": "bg",
+   "src": "song03_quay_ruins",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song03_quay_ruins"
+  },
+  {
+   "op": "show",
+   "actor": "song_ayame",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_ayame",
+   "text": "荷札を揃える手は動くのに、木箱を降ろすときの鼻唄だけが抜けたままよ。"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_kana",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "あたしのコーラスも、下ろす瞬間の重さが決まらないと宙に滑っちゃう。"
+  },
+  {
+   "op": "say",
+   "actor": "song_ayame",
+   "text": "昔は掛け声と一緒に低くハミングしていたの。石に擦れる音と溶け合うように。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "俺が箱の端を支える。荷が着く呼吸に合わせて声を落としてみてくれ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "あたしは上の声で縁を取るね。木箱が止まるまで息を繋ぐよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kana"
+  },
+  {
+   "op": "show",
+   "actor": "song_gen",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "俺が床の響きを拾う。鈍いドンが合図だ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_ayame",
+   "text": "んー……っ、ほら、木箱が座った瞬間に鼻唄が繋がったわ。",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "hide",
+   "actor": "song_gen"
+  },
+  {
+   "op": "show",
+   "actor": "song_kana",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "あたしの声も、石畳の塵と一緒に落ち着いてきた。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "どうしてあの晩に唄が消えたのかは、まだこの跡地も語らないな。"
+  },
+  {
+   "op": "say",
+   "actor": "song_ayame",
+   "text": "それでも荷札を数え続ける限り、この場所の唄は死なない。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "次は風車のある尾根へ登って、残りの呼びかけを確かめよう。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_ayame"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kana"
+  },
+  {
+   "op": "bg",
+   "src": "song03_ridge_wind",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song03_ridge_wind"
+  },
+  {
+   "op": "show",
+   "actor": "song_sora",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_sora",
+   "text": "ぼくの呼びかけ、尾根の草に吸われて向こうの群れまで届かないんだ。"
+  },
+  {
+   "op": "show",
+   "actor": "song_kana",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "高原の風は強いから、ひとりの声だけだと途中で折れちゃうよね。"
+  },
+  {
+   "op": "say",
+   "actor": "song_sora",
+   "text": "そうなんだ。羊追いの杖を振っても、返ってくるのは風の唸りだけ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "俺が尾根の縁へ立って、最初の呼び声を一緒に投げてみる。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "show",
+   "actor": "song_gen",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "俺の拍で風向きを切る。声が散らばらないように。"
+  },
+  {
+   "op": "say",
+   "actor": "song_sora",
+   "text": "おおっ、いま向こうの岩場で返事がした！　呼び唄が通ったよ！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "あたしのコーラスも、風車の羽根の向こうまで伸びていく。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_gen"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "対岸を待つ呼び唄、荷降ろしの鼻唄、そして尾根の呼び声。三つが噛み合った。"
+  },
+  {
+   "op": "say",
+   "actor": "song_sora",
+   "text": "ぼく、なんで歌が止まったか分かんないけど、この呼びかけは手放さない。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_sora"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kana"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "bg",
+   "src": "song03_valley_dusk",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song03_valley_dusk"
+  },
+  {
+   "op": "show",
+   "actor": "song_yoshiki",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_ayame",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_sora",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_yoshiki",
+   "text": "返事が戻っても、なぜあの夜に誰も歌えなかったかは謎のままだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "song_ayame",
+   "text": "私の鼻唄も、対岸の呼び声と尾根の風に支えられて形になったわ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_sora",
+   "text": "ぼくの声、もう谷底で消えたりしないんだね。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yoshiki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_ayame"
+  },
+  {
+   "op": "hide",
+   "actor": "song_sora"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_gen",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_kana",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "夕景の広場で、対岸からの返事がひとつの拍に揃ったぞ！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "あたしのコーラスも、この稜線の向こうへちゃんと届いた。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "理由の扉はまだ閉ざされたままだが、返事を待つ力は確かにある。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "hide",
+   "actor": "song_gen"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kana"
+  },
+  {
+   "op": "show",
+   "actor": "song_yoshiki",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_yoshiki",
+   "text": "対岸の灯りが消えるまでは、俺もここで呼び続ける。また霧が降りたら来い。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "ああ、この待ちの拍は俺が覚えておく。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yoshiki"
+  },
+  {
+   "op": "show",
+   "actor": "song_gen",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "俺は広場の石で合図を刻む。返事が途切れないようにな。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "hide",
+   "actor": "song_gen"
+  },
+  {
+   "op": "show",
+   "actor": "song_ayame",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_kana",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_ayame",
+   "text": "荷揚げ場の灯りを落とす前に、もうひと声だけ重ねておくわ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "あたしは尾根の風を背負って、次の稜線へ抜けるよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_ayame"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kana"
+  },
+  {
+   "op": "show",
+   "actor": "song_sora",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_sora",
+   "text": "夕景の広場から見ても、対岸の返事はちゃんと光ってるね。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "あの光がある限り、この谷の呼びかけは消えない。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_sora"
+  },
+  {
+   "op": "show",
+   "actor": "song_gen",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "よし、別れの拍を打つぞ。それぞれの道へ散ろう。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "hide",
+   "actor": "song_gen"
+  },
+  {
+   "op": "show",
+   "actor": "song_yoshiki",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_ayame",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_sora",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_yoshiki",
+   "text": "鉄橋の向こうから返事が来るたび、ここを思い出せ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_ayame",
+   "text": "夕暮れの冷えに気をつけて、またこの広場で息を合わせましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "song_sora",
+   "text": "ぼくも尾根のてっぺんで、返事を守り続けているよ！"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yoshiki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_ayame"
+  },
+  {
+   "op": "hide",
+   "actor": "song_sora"
+  },
+  {
+   "op": "show",
+   "actor": "song_gen",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_kana",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "谷の返事は受け取った。それぞれの歩幅で先へ進む。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "あたしのコーラスも、対岸の灯りへ届いていく。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "対岸の返事を胸に、この夕景の広場を後にする。",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "hide",
+   "actor": "song_gen"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kana"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "show",
+   "actor": "song_yoshiki",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_ayame",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_yoshiki",
+   "text": "呼び唄の糸は切らさねえ。達者でいろ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_ayame",
+   "text": "私も、この鼻唄のまま夕闇を見送るわ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yoshiki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_ayame"
+  },
+  {
+   "op": "show",
+   "actor": "song_sora",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_kana",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_sora",
+   "text": "風車の羽根が止まっても、返事は消えないよ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "あたしもその響きを連れて、次の朝へ渡る。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_sora"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kana"
+  },
+  {
+   "op": "show",
+   "actor": "song_gen",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "ランタンの灯りは消えない。また会う日まで息を切らすなよ、対岸の返事を頼んだぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "ああ、気をつけてな。声は必ず届く、また戻ってくる。"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "よし、見届けた。谷の夕暮れはここで一区切りだ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "鉄橋と尾根の返事を背負って、俺は前へ進む。"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "対岸の灯りへ、それぞれの歩幅で踏み出そう。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_gen"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "鉄橋と荷揚げ場と尾根の返事は揃った。夕景の谷はここで幕を下ろす。"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

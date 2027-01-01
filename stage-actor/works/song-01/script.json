@@ -1,0 +1,846 @@
+{
+ "meta": {
+  "id": "song-01",
+  "title": "三つの歌 ― 街道と宿場の唄",
+  "original": "アドベンチャーRPG『SONG OF THREE: The Forgotten Voice』のシナリオを基にしたNONO座新作",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 12,
+  "synopsis": "旅人のnonoは、夕暮れの分かれ道で元道案内のタツオ、宿場町で賄いのハルナ、川辺で見習い御者のコノハと出会い、それぞれの「頼まれ唄」を受け取る。凪の夜に止まったままの唄い方は、理由の分からないまま、届けることで少しずつほどけていく。ジンとミハルが道中を支える、nonoルートの物語。",
+  "note": "本脚本はゲームのシナリオを舞台用に再構成した翻案であり、ゲーム内の文章の転載ではない。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "nono",
+   "actor": "nono",
+   "costume": "default"
+  },
+  {
+   "role": "ジン",
+   "actor": "song_jin",
+   "costume": "default"
+  },
+  {
+   "role": "ミハル",
+   "actor": "song_miharu",
+   "costume": "default"
+  },
+  {
+   "role": "タツオ",
+   "actor": "song_tatsuo",
+   "costume": "default"
+  },
+  {
+   "role": "ハルナ",
+   "actor": "song_haruna",
+   "costume": "default"
+  },
+  {
+   "role": "コノハ",
+   "actor": "song_konoha",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "song01_fork_dusk": "bg/song01_fork_dusk-2048x1152.png",
+  "song01_inn_eaves": "bg/song01_inn_eaves-2048x1152.png",
+  "song01_river_wash": "bg/song01_river_wash-2048x1152.png",
+  "song01_dawn_square": "bg/song01_dawn_square-2048x1152.png"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "bg",
+   "src": "song01_fork_dusk",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song01_fork_dusk"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "夕暮れの分かれ道で、唄が止まったままの夜がまだ残っている。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_jin",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "石畳の端まで来たけれど、なぜ歌えなくなったのかはまだ分からない。"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "弦をはじいても、返ってくるのは乾いた風ばかりだな。"
+  },
+  {
+   "op": "show",
+   "actor": "song_tatsuo",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_tatsuo",
+   "text": "道しるべの口笛が途切れた理由も、この分かれ道は黙ったままだ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "誰かが間違えたわけじゃない気もする。ただ、きっかけが掴めない。"
+  },
+  {
+   "op": "say",
+   "actor": "song_tatsuo",
+   "text": "あの晩は気づけば息が詰まっていた。わしとて訳は知らん。"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "それでも杖の先に、かすかな灯りが残っているように見える。"
+  },
+  {
+   "op": "say",
+   "actor": "song_tatsuo",
+   "text": "口笛を吹こうとして唇が震える。けれど、息の置き場は覚えている。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "理由が分からなくても、この街道の節を確かめるところから始めよう。",
+   "eyes": "normal"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "よし、道案内の口笛をひとつ受け取った。次は軒先へ回る。"
+  },
+  {
+   "op": "say",
+   "actor": "song_tatsuo",
+   "text": "夕闇が落ちる前に、宿の灯りへ息を繋いでやりな。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "hide",
+   "actor": "song_jin"
+  },
+  {
+   "op": "hide",
+   "actor": "song_tatsuo"
+  },
+  {
+   "op": "bg",
+   "src": "song01_inn_eaves",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song01_inn_eaves"
+  },
+  {
+   "op": "show",
+   "actor": "song_miharu",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_haruna",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "釜の蓋が鳴るたび、止まっていた子守唄の拍子が揺れるね。"
+  },
+  {
+   "op": "say",
+   "actor": "song_haruna",
+   "text": "あたしのハミングは、帰りを待つ人の背中を撫でるためのものだった。"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "布巾から上がる湯気が、途切れた旋律の輪郭をなぞっている。"
+  },
+  {
+   "op": "say",
+   "actor": "song_haruna",
+   "text": "ひとりきりで喉を鳴らしても、返事がなければすぐに消えてしまう。"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "だから私が木端を刻むよ。あんたの息に合わせれば、きっと届く。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "show",
+   "actor": "song_jin",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "低めの刻みにすると、古い街道の足音と噛み合うな。"
+  },
+  {
+   "op": "say",
+   "actor": "song_haruna",
+   "text": "木杓子を握り直したら、胸の奥の冷えが少しだけほどけた。"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "ほら、かすかなハミングが軒先の梁まで揺れているよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_jin"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "なぜあの夜に声が消えたのか、この湯気はまだ語らない。"
+  },
+  {
+   "op": "say",
+   "actor": "song_haruna",
+   "text": "頼まれ唄の約束を忘れない限り、宿の火は消えないわ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "次は川辺へ降りて、残りのひとつを拾いに行こう。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_miharu"
+  },
+  {
+   "op": "hide",
+   "actor": "song_haruna"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "bg",
+   "src": "song01_river_wash",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song01_river_wash"
+  },
+  {
+   "op": "show",
+   "actor": "song_konoha",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "song_konoha",
+   "text": "ぼくの御者唄、蹄鉄の拍子ごと川面に沈んじゃったみたいなんだ。"
+  },
+  {
+   "op": "show",
+   "actor": "song_miharu",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "水は音を隠すけれど、石の並びまでは消せないよ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_konoha",
+   "text": "ブラシで泥を落とす手つきも、昔みたいに速くはならなくてさ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "急がなくていい。水音に紛れたリズムをひとつずつ数えよう。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "show",
+   "actor": "song_jin",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "手綱を鳴らす間隔を揃えると、川霧の向こうで光が跳ねる。"
+  },
+  {
+   "op": "say",
+   "actor": "song_konoha",
+   "text": "あ、いま浅瀬の石が白く光った。唄の入りを思い出した！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "いい調子。そのまま終わりの音まで繋いでみて。"
+  },
+  {
+   "op": "say",
+   "actor": "song_konoha",
+   "text": "蹄鉄の歌が戻ったら、荷車も軽くなる気がするよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_jin"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "川辺の拍子が整ったことで、街道の記憶がひと続きになった。"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "誰かが受けてくれると信じて息を吐けば、唄はちゃんと返るね。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_miharu"
+  },
+  {
+   "op": "hide",
+   "actor": "song_konoha"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "bg",
+   "src": "song01_fork_dusk",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song01_fork_dusk"
+  },
+  {
+   "op": "show",
+   "actor": "song_tatsuo",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_haruna",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_konoha",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_tatsuo",
+   "text": "三つの節が揃っても、なぜあの夜に声が消えたかはまだ謎のままよ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "song_haruna",
+   "text": "あたしのハミングも、口笛と蹄の音に支えられて形になった。"
+  },
+  {
+   "op": "say",
+   "actor": "song_konoha",
+   "text": "ぼくの唄、もう川底で迷子になんてならないんだね。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_tatsuo"
+  },
+  {
+   "op": "hide",
+   "actor": "song_haruna"
+  },
+  {
+   "op": "hide",
+   "actor": "song_konoha"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_jin",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_miharu",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "街道の三つの節が、ようやくひとつの形になったぞ！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "この土地の頼まれ唄は、ちゃんと次の息へ渡せたね。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "胸の奥の沈黙が、少しだけ輪郭を取り戻した気がする。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "hide",
+   "actor": "song_jin"
+  },
+  {
+   "op": "hide",
+   "actor": "song_miharu"
+  },
+  {
+   "op": "bg",
+   "src": "song01_dawn_square",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song01_dawn_square"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "街道の唄は目を覚ました。夜明けはまだ先だが、沈黙は破られた。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_jin",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "道標の影が薄れても、耳に残った口笛は消えない。"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "バンジョーの糸を巻き直して、この街道の夜を見送ろう。"
+  },
+  {
+   "op": "show",
+   "actor": "song_miharu",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "私も木端を布に包んでおく。どこでも拍子は刻めるから。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "街道で交わしたこの節を、忘れないように持ち帰る。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "hide",
+   "actor": "song_jin"
+  },
+  {
+   "op": "hide",
+   "actor": "song_miharu"
+  },
+  {
+   "op": "show",
+   "actor": "song_tatsuo",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_tatsuo",
+   "text": "わしの杖が鳴るたび、古い道の記憶がまた一歩前へ進む。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_tatsuo"
+  },
+  {
+   "op": "show",
+   "actor": "song_haruna",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_konoha",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_haruna",
+   "text": "湯気の消えないうちに、この唄の温もりを残しておきたいわ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_konoha",
+   "text": "ぼくも手綱を離さずに、朝が来るのを待っているよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_haruna"
+  },
+  {
+   "op": "hide",
+   "actor": "song_konoha"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "三つの地点をめぐる別れの時が来た。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "song01_fork_dusk",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song01_fork_dusk"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_tatsuo",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_tatsuo",
+   "text": "分かれ道で迷うなよ。最初の音さえあれば、道は折れない。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "ありがとう。その口笛を胸に、街道を歩き続ける。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_tatsuo"
+  },
+  {
+   "op": "show",
+   "actor": "song_jin",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "おっと、石の隙間に落ちていた欠片も忘れずに拾っておけ。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "hide",
+   "actor": "song_jin"
+  },
+  {
+   "op": "bg",
+   "src": "song01_inn_eaves",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song01_inn_eaves"
+  },
+  {
+   "op": "show",
+   "actor": "song_haruna",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_miharu",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_haruna",
+   "text": "あんたたちの足音が遠ざかっても、軒先の拍子は続けておくわ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "私もまた戻ってくるから、そのときはもっと大きな声で歌おう。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_haruna"
+  },
+  {
+   "op": "hide",
+   "actor": "song_miharu"
+  },
+  {
+   "op": "bg",
+   "src": "song01_river_wash",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song01_river_wash"
+  },
+  {
+   "op": "show",
+   "actor": "song_konoha",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_konoha",
+   "text": "川風が変わったよ。この流れの向こうにも、まだ知らない息がある気がする。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "それはきっと、この街道の続きを待っている声だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_konoha"
+  },
+  {
+   "op": "show",
+   "actor": "song_jin",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "よし、荷をまとめて見送りだ。街道の夜は明けた。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "hide",
+   "actor": "song_jin"
+  },
+  {
+   "op": "bg",
+   "src": "song01_dawn_square",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song01_dawn_square"
+  },
+  {
+   "op": "show",
+   "actor": "song_tatsuo",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_haruna",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_konoha",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_tatsuo",
+   "text": "見送りの口笛を吹いてやる。達者でな。"
+  },
+  {
+   "op": "say",
+   "actor": "song_haruna",
+   "text": "道中の冷えに気をつけて、またこの軒先へ帰っておいで。"
+  },
+  {
+   "op": "say",
+   "actor": "song_konoha",
+   "text": "ぼくも次の朝まで、このリズムを守っているよ！"
+  },
+  {
+   "op": "hide",
+   "actor": "song_tatsuo"
+  },
+  {
+   "op": "hide",
+   "actor": "song_haruna"
+  },
+  {
+   "op": "hide",
+   "actor": "song_konoha"
+  },
+  {
+   "op": "show",
+   "actor": "song_jin",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_miharu",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "街道の拍子は刻み終えた。ここから先は、それぞれの息で進む。"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "私の刻みも、きっとこの空のどこかへ届くはず。"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "行こう。忘れた唄の理由を見つけるその日まで。",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "hide",
+   "actor": "song_jin"
+  },
+  {
+   "op": "hide",
+   "actor": "song_miharu"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "街道の幕は下りる。これにて完。"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

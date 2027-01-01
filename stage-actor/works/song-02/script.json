@@ -1,0 +1,829 @@
+{
+ "meta": {
+  "id": "song-02",
+  "title": "三つの歌 ― 「ラ」を待つ埠頭",
+  "original": "アドベンチャーRPG『SONG OF THREE: The Forgotten Voice』のシナリオを基にしたNONO座新作",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 12,
+  "synopsis": "テナーサックスのリトは、雨上がりの埠頭で船具屋のミナト、夜霧のジャズ喫茶で焙煎士のサキ、路地裏で新聞配達見習いのコウタと出会う。まず相手の音を聞くリトが、三人の止まった唄に寄り添う。シオとルカが支える、リトルートの物語。",
+  "note": "本脚本はゲームのシナリオを舞台用に再構成した翻案であり、ゲーム内の文章の転載ではない。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "リト",
+   "actor": "chasm_rito",
+   "costume": "default"
+  },
+  {
+   "role": "シオ",
+   "actor": "song_shio",
+   "costume": "default"
+  },
+  {
+   "role": "ルカ",
+   "actor": "song_luka",
+   "costume": "default"
+  },
+  {
+   "role": "ミナト",
+   "actor": "song_minato",
+   "costume": "default"
+  },
+  {
+   "role": "サキ",
+   "actor": "song_saki",
+   "costume": "default"
+  },
+  {
+   "role": "コウタ",
+   "actor": "song_kouta",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "song02_pier_rain": "bg/song02_pier_rain-2048x1152.png",
+  "song02_jazz_fog": "bg/song02_jazz_fog-2048x1152.png",
+  "song02_alley_stairs": "bg/song02_alley_stairs-2048x1152.png",
+  "song02_harbor_dawn": "bg/song02_harbor_dawn-2048x1152.png"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "bg",
+   "src": "song02_pier_rain",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song02_pier_rain"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "潮が引いたあとの石畳に、息の置き場を忘れた港の夜が座っている。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_minato",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_minato",
+   "text": "おれの唄はな、途中で切れると意味がねえ。腹の底から最後まで吐ききってこそだ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "防波堤の端まで吸ったまま、わたしの耳にはまだ戻ってこないんだな。"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "私の弦も、長い息の着地点を探して空を切っている。"
+  },
+  {
+   "op": "say",
+   "actor": "song_minato",
+   "text": "なぜあの晩に喉が詰まったのかは知らん。だが、半端な息じゃ船は出せねえ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "いまここで一本だけ吐ききってみない？　短い合図はいらない気がする。"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "私が開放弦を鳴らす。その響きが尽きるまで、息を切らさずに。"
+  },
+  {
+   "op": "say",
+   "actor": "song_minato",
+   "text": "ふう……っ、ほら、鉄環の向こうまで届いたろ。これが埠頭の唄の芯だ。",
+   "eyes": "closed",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "途切れなかったね。最後まで吐ききった音には、ちゃんと重さがある。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "余韻が落ちる前に、次の音程を確かめに行こう。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "song_minato"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "bg",
+   "src": "song02_jazz_fog",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song02_jazz_fog"
+  },
+  {
+   "op": "show",
+   "actor": "song_saki",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_saki",
+   "text": "豆が弾ける音はするのに、私の唄だけがどこにも乗らないの。"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_luka",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "コードの端が欠けてるんだよね。基準になる一音が抜けてるから。"
+  },
+  {
+   "op": "say",
+   "actor": "song_saki",
+   "text": "昔は誰かが先に『ラ』を置いてくれた。それがあれば、私の声も立てる。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "サックスの管を温めておいた。ここで『ラ』を吹いてもいい？"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "うん、その高さで受ける。あたしの左手で床を揺らすから。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_luka"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "私も低音で支える。霧の壁が薄れるのを待とう。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "――ラ、の響きをガラス戸にそっと当ててみるね。",
+   "eyes": "normal",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "song_saki",
+   "text": "ああ、そこだわ。その『ラ』をもらえたら、私の唄が立っていく！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "焙煎の香りと音程が噛み合った。店内の空気が変わる。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "show",
+   "actor": "song_luka",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "『ラ』が軸になった途端、あたしの和音も迷わなくなったよ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_saki",
+   "text": "なぜあの夜に基準が消えたのかは分からないけれど、いまは歌える。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "管を下ろしても、わたしの耳の奥に『ラ』が静かに残っている。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_saki"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "song_luka"
+  },
+  {
+   "op": "bg",
+   "src": "song02_alley_stairs",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song02_alley_stairs"
+  },
+  {
+   "op": "show",
+   "actor": "song_kouta",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_kouta",
+   "text": "ねえ、こっちへおいでよ。チョークの『ねえ』が踏めないんだ。"
+  },
+  {
+   "op": "show",
+   "actor": "song_luka",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "遊び唄の『ねえ』って、返事がないと途中で止まるルールだよね。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kouta",
+   "text": "そうなんだ！　ぼくが『ねえ』って跳ねても、誰も『なあに』って言わなくてさ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "じゃあ、わたしが一段下から『なあに』と返してみるよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "私の足音で間を測る。駆け足が崩れないように。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kouta",
+   "text": "ねえ！　『なあに』！　ねえ、もう一回、石段のてっぺんまで！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "遊び唄の拍が戻ると、路地の影まで軽くなる。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "『ねえ』の跳ね方が、さっきの『ラ』と妙に似てるんだよね。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kouta",
+   "text": "ぼく、なんで歌が止まったか分かんないけど、『ねえ』は忘れないよ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "三つの欠片が揃ったね。長い息、基準の『ラ』、そして『ねえ』。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kouta"
+  },
+  {
+   "op": "hide",
+   "actor": "song_luka"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "bg",
+   "src": "song02_pier_rain",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song02_pier_rain"
+  },
+  {
+   "op": "show",
+   "actor": "song_minato",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_saki",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_kouta",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_minato",
+   "text": "息を吐ききっても、なぜあの夜にみんな黙ったかは謎のままだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "song_saki",
+   "text": "サックスの『ラ』がなければ、私の声は今も霧の中だったわ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kouta",
+   "text": "『ねえ』って呼んだら、ちゃんと返事が返ってくるようになったよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_minato"
+  },
+  {
+   "op": "hide",
+   "actor": "song_saki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kouta"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_luka",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "埠頭と喫茶と階段が、ひとつの呼吸でつながったね。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "私の低音も、この三つの節を逃がさずに抱えている。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "同じ形をしていながら、まだ答えの手前には届いていないみたいだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "hide",
+   "actor": "song_luka"
+  },
+  {
+   "op": "bg",
+   "src": "song02_harbor_dawn",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song02_harbor_dawn"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_luka",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "私はこのまま港の残響を確かめておく。弦が冷えないうちに。"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "あたしは喫茶の扉へ戻るよ。鍵盤の『ラ』を忘れないように。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "別れはここで揃えないまま、それぞれの持ち場で息を続けてね。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_luka"
+  },
+  {
+   "op": "show",
+   "actor": "song_minato",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_minato",
+   "text": "おれは滑車の綱を巻く。長い息の続きは、また潮が満ちたときに。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_minato"
+  },
+  {
+   "op": "show",
+   "actor": "song_saki",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_saki",
+   "text": "私は銅のポットを磨いておく。あんたの『ラ』を待つために。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_saki"
+  },
+  {
+   "op": "show",
+   "actor": "song_kouta",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_kouta",
+   "text": "ねえ、またこの石段で『なあに』って言ってね！"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "うん、わたしも必ず返すよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kouta"
+  },
+  {
+   "op": "show",
+   "actor": "song_minato",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "song_minato",
+   "text": "おれの息が切れるまでは、この防波堤は沈まねえ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "私の低音も、水面の揺れに合わせて残しておく。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_minato"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "show",
+   "actor": "song_saki",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_luka",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_saki",
+   "text": "『ラ』の余韻が冷めないうちに、次の豆を煎り始めるわ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "あたしも指先の感覚をメモしておくよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_saki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_luka"
+  },
+  {
+   "op": "show",
+   "actor": "song_kouta",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_kouta",
+   "text": "ねえ、朝日が当たってもチョークの線は消えないかな。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "石に染みついた拍子なら、雨でも流れないはずさ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kouta"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "港の夜は明けた。それぞれの音を抱えて進もう。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "show",
+   "actor": "song_luka",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_saki",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_minato",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "あたしのコードも、この霧の向こうへ届く。"
+  },
+  {
+   "op": "say",
+   "actor": "song_saki",
+   "text": "私の唄も、次の朝へちゃんと渡せたわ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_minato",
+   "text": "おれの節も、まだ終わっちゃいねえ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_luka"
+  },
+  {
+   "op": "hide",
+   "actor": "song_saki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_minato"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "『ラ』を覚えている限り、この港の歌はきっと消えない。",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_kouta",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "私は最後の余韻を見届ける。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kouta",
+   "text": "ねえ、またね！"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kouta"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "まだ解けない静けさの先へ、ゆっくり歩いていこう。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "show",
+   "actor": "song_minato",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_minato",
+   "text": "潮が引いても、綱は緩めねえ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "私も、この低音のまま朝を見守る。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_minato"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "また会える日を待っているよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "息は吐ききられ、基準は鳴り、遊び唄は跳ねた。夜明けの港はここで幕を下ろす。"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

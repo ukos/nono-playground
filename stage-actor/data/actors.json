@@ -1885,6 +1885,512 @@
      "date": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "song_yuma",
+   "name": "ユーマ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_jin",
+   "name": "ジン",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "anger_normal",
+    "sorrow_normal",
+    "fun_normal",
+    "surprise_normal",
+    "crying_normal",
+    "closed_normal"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "納品された表情差分のみを取り込み（口open合成なし。目と口の同時指定時はbaseへフォールバック）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_miharu",
+   "name": "ミハル",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_shio",
+   "name": "シオ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_luka",
+   "name": "ルカ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_gen",
+   "name": "ゲン",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "anger_normal",
+    "sorrow_normal",
+    "fun_normal",
+    "surprise_normal",
+    "crying_normal",
+    "closed_normal"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "納品された表情差分のみを取り込み（口open合成なし。目と口の同時指定時はbaseへフォールバック）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_kana",
+   "name": "カナ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "anger_normal",
+    "sorrow_normal",
+    "fun_normal",
+    "surprise_normal",
+    "crying_normal",
+    "closed_normal"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "納品された表情差分のみを取り込み（口open合成なし。目と口の同時指定時はbaseへフォールバック）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_tatsuo",
+   "name": "タツオ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_haruna",
+   "name": "ハルナ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "anger_normal",
+    "sorrow_normal",
+    "fun_normal",
+    "surprise_normal",
+    "crying_normal",
+    "closed_normal"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "納品された表情差分のみを取り込み（口open合成なし。目と口の同時指定時はbaseへフォールバック）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_konoha",
+   "name": "コノハ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "anger_normal",
+    "sorrow_normal",
+    "fun_normal",
+    "surprise_normal",
+    "crying_normal",
+    "closed_normal"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "納品された表情差分のみを取り込み（口open合成なし。目と口の同時指定時はbaseへフォールバック）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_minato",
+   "name": "ミナト",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "anger_normal",
+    "sorrow_normal",
+    "fun_normal",
+    "surprise_normal",
+    "crying_normal",
+    "closed_normal"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "納品された表情差分のみを取り込み（口open合成なし。目と口の同時指定時はbaseへフォールバック）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_saki",
+   "name": "サキ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "anger_normal",
+    "sorrow_normal",
+    "fun_normal",
+    "surprise_normal",
+    "crying_normal",
+    "closed_normal"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "納品された表情差分のみを取り込み（口open合成なし。目と口の同時指定時はbaseへフォールバック）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_kouta",
+   "name": "コウタ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "anger_normal",
+    "sorrow_normal",
+    "fun_normal",
+    "surprise_normal",
+    "crying_normal",
+    "closed_normal"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "納品された表情差分のみを取り込み（口open合成なし。目と口の同時指定時はbaseへフォールバック）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_yoshiki",
+   "name": "ヨシキ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "anger_normal",
+    "sorrow_normal",
+    "fun_normal",
+    "surprise_normal",
+    "crying_normal",
+    "closed_normal"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "納品された表情差分のみを取り込み（口open合成なし。目と口の同時指定時はbaseへフォールバック）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_ayame",
+   "name": "アヤメ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "anger_normal",
+    "sorrow_normal",
+    "fun_normal",
+    "surprise_normal",
+    "crying_normal",
+    "closed_normal"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "納品された表情差分のみを取り込み（口open合成なし。目と口の同時指定時はbaseへフォールバック）",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "song_sora",
+   "name": "ソラ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31〜2027-01-01納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2027-01-01"
+    }
+   ]
   }
  ]
 }

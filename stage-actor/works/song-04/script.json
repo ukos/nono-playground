@@ -1,0 +1,1204 @@
+{
+ "meta": {
+  "id": "song-04",
+  "title": "三つの歌 ― 四十二日目の朝",
+  "original": "アドベンチャーRPG『SONG OF THREE: The Forgotten Voice』のシナリオを基にしたNONO座新作",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 14,
+  "synopsis": "四十二日目の朝、旅人3人と仲間6人、住人9人が初めて一堂に会する。九つの断片がつながり、一つの古い節の姿が現れる。凪の夜の真相――あの夜、世界中の全員が同時に息を吸い、唄う人が一人もいなかったため、受け取る声がなかった――が明かされるフィナーレ。",
+  "note": "本脚本はゲームのシナリオを舞台用に再構成した翻案であり、ゲーム内の文章の転載ではない。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "nono",
+   "actor": "nono",
+   "costume": "default"
+  },
+  {
+   "role": "リト",
+   "actor": "chasm_rito",
+   "costume": "default"
+  },
+  {
+   "role": "ユーマ",
+   "actor": "song_yuma",
+   "costume": "default"
+  },
+  {
+   "role": "ジン",
+   "actor": "song_jin",
+   "costume": "default"
+  },
+  {
+   "role": "ミハル",
+   "actor": "song_miharu",
+   "costume": "default"
+  },
+  {
+   "role": "シオ",
+   "actor": "song_shio",
+   "costume": "default"
+  },
+  {
+   "role": "ルカ",
+   "actor": "song_luka",
+   "costume": "default"
+  },
+  {
+   "role": "ゲン",
+   "actor": "song_gen",
+   "costume": "default"
+  },
+  {
+   "role": "カナ",
+   "actor": "song_kana",
+   "costume": "default"
+  },
+  {
+   "role": "タツオ",
+   "actor": "song_tatsuo",
+   "costume": "default"
+  },
+  {
+   "role": "ハルナ",
+   "actor": "song_haruna",
+   "costume": "default"
+  },
+  {
+   "role": "コノハ",
+   "actor": "song_konoha",
+   "costume": "default"
+  },
+  {
+   "role": "ミナト",
+   "actor": "song_minato",
+   "costume": "default"
+  },
+  {
+   "role": "サキ",
+   "actor": "song_saki",
+   "costume": "default"
+  },
+  {
+   "role": "コウタ",
+   "actor": "song_kouta",
+   "costume": "default"
+  },
+  {
+   "role": "ヨシキ",
+   "actor": "song_yoshiki",
+   "costume": "default"
+  },
+  {
+   "role": "アヤメ",
+   "actor": "song_ayame",
+   "costume": "default"
+  },
+  {
+   "role": "ソラ",
+   "actor": "song_sora",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "song04_day42_dawn": "bg/song04_day42_dawn-2048x1152.png",
+  "song04_chorus_terrace": "bg/song04_chorus_terrace-2048x1152.png",
+  "song04_horizon_wind": "bg/song04_horizon_wind-2048x1152.png"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "bg",
+   "src": "song04_day42_dawn",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song04_day42_dawn"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "四十二日目の朝が来た。沈黙の理由を確かめるための集まりが、いま始まる。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "三つの場所を巡って持ち寄った断片が、この朝でようやく一列に並ぶ。"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "わたしの耳に残っていた『ラ』も、この広場の空気だと少し違って聞こえる。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "対岸の返事だって、ここで聴けばただの反響じゃないと分かるはずだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "bg",
+   "src": "song04_chorus_terrace",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song04_chorus_terrace"
+  },
+  {
+   "op": "show",
+   "actor": "song_tatsuo",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_haruna",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_konoha",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_tatsuo",
+   "text": "口笛の入りは、息を吸い込む直前の短い間だった。"
+  },
+  {
+   "op": "say",
+   "actor": "song_haruna",
+   "text": "あたしのハミングは、その間を受け止めて揺れるふたつ目の音。"
+  },
+  {
+   "op": "say",
+   "actor": "song_konoha",
+   "text": "ぼくの蹄の拍は、三つ目で地面を蹴る跳ね上がりなんだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_tatsuo"
+  },
+  {
+   "op": "hide",
+   "actor": "song_haruna"
+  },
+  {
+   "op": "hide",
+   "actor": "song_konoha"
+  },
+  {
+   "op": "show",
+   "actor": "song_minato",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_saki",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_kouta",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_minato",
+   "text": "おれの長い息は、四つ目で底まで下りていく重さだ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_saki",
+   "text": "私の『ラ』は、五つ目で天井へ抜ける基準の柱。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kouta",
+   "text": "ぼくの『ねえ』は、六つ目で隣の肩を叩く呼びかけさ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_minato"
+  },
+  {
+   "op": "hide",
+   "actor": "song_saki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kouta"
+  },
+  {
+   "op": "show",
+   "actor": "song_yoshiki",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_ayame",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_sora",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_yoshiki",
+   "text": "俺の呼び唄は、七つ目で向こう岸へ橋を架ける。"
+  },
+  {
+   "op": "say",
+   "actor": "song_ayame",
+   "text": "私の鼻唄は、八つ目で荷を降ろすときの静かな着地。"
+  },
+  {
+   "op": "say",
+   "actor": "song_sora",
+   "text": "ぼくの尾根の声は、九つ目で空へ返して次へ渡すんだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yoshiki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_ayame"
+  },
+  {
+   "op": "hide",
+   "actor": "song_sora"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "待って。いま九つの断片がつながって、ひとつの古い節になった！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "しかも、わたしたち三人がそれぞれの旅で持ち帰った歌と、まったく同じ形をしている。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "分かれていたんじゃない。最初からひとつの古い節を、別々の角度からなぞっていたんだ。",
+   "eyes": "normal"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "show",
+   "actor": "song_jin",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_miharu",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "なるほど、節の形が揃ったところで、なぜあの夜に止まったのかが見えてくる。"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "あの夜、世界中の全員が同時に息を吸ったんだよ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "唄っている人が一人もいなかったため、受け取る声がなく、誰も次を出せなかった。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_jin"
+  },
+  {
+   "op": "hide",
+   "actor": "song_miharu"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "show",
+   "actor": "song_luka",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_gen",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_kana",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "全員が同じ拍で息を吸い込んだら、空っぽの余白だけが残ったってことか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "誰かが悪かったわけじゃねえ。ただ、最初に吐く番が空白になったんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "あたしたちのコーラスも、受け手がいなければ音にならないもんね。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_luka"
+  },
+  {
+   "op": "hide",
+   "actor": "song_gen"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kana"
+  },
+  {
+   "op": "bg",
+   "src": "song04_horizon_wind",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song04_horizon_wind"
+  },
+  {
+   "op": "show",
+   "actor": "song_tatsuo",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_minato",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_yoshiki",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_tatsuo",
+   "text": "四十二日間、吸い込んだままの息を、わしらが抱えていたわけだ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_minato",
+   "text": "なら、いまここで吐ききれば、空白は埋まる。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yoshiki",
+   "text": "俺が呼べば、対岸の誰かが必ず返す。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_tatsuo"
+  },
+  {
+   "op": "hide",
+   "actor": "song_minato"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yoshiki"
+  },
+  {
+   "op": "show",
+   "actor": "song_haruna",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_saki",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_ayame",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_haruna",
+   "text": "あたしのハミングは、もうひとりぼっちじゃないわ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_saki",
+   "text": "基準の『ラ』が戻ったから、私の声も迷わず立てる。"
+  },
+  {
+   "op": "say",
+   "actor": "song_ayame",
+   "text": "荷を降ろす静けさにも、ちゃんと歌が宿るようになったのね。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_haruna"
+  },
+  {
+   "op": "hide",
+   "actor": "song_saki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_ayame"
+  },
+  {
+   "op": "show",
+   "actor": "song_konoha",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_kouta",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_sora",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_konoha",
+   "text": "ぼくの拍子も、みんなと一緒だと跳ねるんだ！"
+  },
+  {
+   "op": "say",
+   "actor": "song_kouta",
+   "text": "『ねえ』って呼んだら、今度は世界じゅうが『なあに』って返しそうだよ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_sora",
+   "text": "ぼくの呼び声も、この朝の風に乗って遠くまで行く。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_konoha"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kouta"
+  },
+  {
+   "op": "hide",
+   "actor": "song_sora"
+  },
+  {
+   "op": "show",
+   "actor": "song_jin",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_gen",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "低音と拍子が揃えば、最初のひと息を逃がさない。"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "私が受け止める。誰が先に歌い出しても。"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "俺が合図を打つ。四十二日目の朝にふさわしい拍でな。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_jin"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "hide",
+   "actor": "song_gen"
+  },
+  {
+   "op": "show",
+   "actor": "song_miharu",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_luka",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_kana",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "木端の刻みが、みんなの息をひとつの輪にするよ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "あたしの和音も、その輪のなかで光る。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "あたしは上の声で、朝の空へ歌を伸ばす。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_miharu"
+  },
+  {
+   "op": "hide",
+   "actor": "song_luka"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kana"
+  },
+  {
+   "op": "bg",
+   "src": "song04_day42_dawn",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song04_day42_dawn"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "九つの断片と三つの歌が重なった。いま、この朝で歌い出そう！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "わたしの『ラ』を置くね。受け取ってくれる人がいるから。",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "俺も息を吐ききる。この朝の節が、次の夜までつながるように！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "show",
+   "actor": "song_tatsuo",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_haruna",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_konoha",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_tatsuo",
+   "text": "口笛が鳴った。"
+  },
+  {
+   "op": "say",
+   "actor": "song_haruna",
+   "text": "ハミングが重なった。"
+  },
+  {
+   "op": "say",
+   "actor": "song_konoha",
+   "text": "蹄の拍が跳ねた。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_tatsuo"
+  },
+  {
+   "op": "hide",
+   "actor": "song_haruna"
+  },
+  {
+   "op": "hide",
+   "actor": "song_konoha"
+  },
+  {
+   "op": "show",
+   "actor": "song_minato",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_saki",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_kouta",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_minato",
+   "text": "長い息が満ちた。"
+  },
+  {
+   "op": "say",
+   "actor": "song_saki",
+   "text": "『ラ』が響いた。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kouta",
+   "text": "『ねえ』が返った。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_minato"
+  },
+  {
+   "op": "hide",
+   "actor": "song_saki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kouta"
+  },
+  {
+   "op": "show",
+   "actor": "song_yoshiki",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_ayame",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_sora",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_yoshiki",
+   "text": "呼び唄が届いた。"
+  },
+  {
+   "op": "say",
+   "actor": "song_ayame",
+   "text": "鼻唄が降りた。"
+  },
+  {
+   "op": "say",
+   "actor": "song_sora",
+   "text": "尾根が応えた。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yoshiki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_ayame"
+  },
+  {
+   "op": "hide",
+   "actor": "song_sora"
+  },
+  {
+   "op": "show",
+   "actor": "song_jin",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_miharu",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "拍子は崩れない。"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "刻みは続く。"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "低音は揺るがない。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_jin"
+  },
+  {
+   "op": "hide",
+   "actor": "song_miharu"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "show",
+   "actor": "song_luka",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_gen",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_kana",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "和音が満ちた。"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "合図が立った。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "コーラスが昇った。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_luka"
+  },
+  {
+   "op": "hide",
+   "actor": "song_gen"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kana"
+  },
+  {
+   "op": "show",
+   "actor": "song_tatsuo",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_minato",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_yoshiki",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_tatsuo",
+   "text": "もう息を溜め込まなくていい。"
+  },
+  {
+   "op": "say",
+   "actor": "song_minato",
+   "text": "受け取る声がここにある。"
+  },
+  {
+   "op": "say",
+   "actor": "song_yoshiki",
+   "text": "対岸の灯りも、同じ朝を見ている。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_tatsuo"
+  },
+  {
+   "op": "hide",
+   "actor": "song_minato"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yoshiki"
+  },
+  {
+   "op": "show",
+   "actor": "song_haruna",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_saki",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_ayame",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_haruna",
+   "text": "四十二日目の朝に、唄が帰ってきたわ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_saki",
+   "text": "この『ラ』は、もう誰にも奪われない。"
+  },
+  {
+   "op": "say",
+   "actor": "song_ayame",
+   "text": "静けさも、歌の一部になったのね。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_haruna"
+  },
+  {
+   "op": "hide",
+   "actor": "song_saki"
+  },
+  {
+   "op": "hide",
+   "actor": "song_ayame"
+  },
+  {
+   "op": "show",
+   "actor": "song_konoha",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_kouta",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_sora",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_konoha",
+   "text": "また次の夜が来ても、大丈夫だよね。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kouta",
+   "text": "うん、みんなで『ねえ』って呼べばいいんだ！"
+  },
+  {
+   "op": "say",
+   "actor": "song_sora",
+   "text": "朝日が、三つの土地をひとつに照らしてる。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_konoha"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kouta"
+  },
+  {
+   "op": "hide",
+   "actor": "song_sora"
+  },
+  {
+   "op": "show",
+   "actor": "song_jin",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_miharu",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_shio",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_jin",
+   "text": "旅の記録は、この一節で閉じる。"
+  },
+  {
+   "op": "say",
+   "actor": "song_miharu",
+   "text": "またどこかで、同じ拍を刻もう。"
+  },
+  {
+   "op": "say",
+   "actor": "song_shio",
+   "text": "私の低音は、いつでもここにある。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_jin"
+  },
+  {
+   "op": "hide",
+   "actor": "song_miharu"
+  },
+  {
+   "op": "hide",
+   "actor": "song_shio"
+  },
+  {
+   "op": "show",
+   "actor": "song_luka",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "song_gen",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_kana",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "song_luka",
+   "text": "あたしのコードも、この朝に溶けたよ。"
+  },
+  {
+   "op": "say",
+   "actor": "song_gen",
+   "text": "よし、見届けた。"
+  },
+  {
+   "op": "say",
+   "actor": "song_kana",
+   "text": "歌は、ひとりじゃなく輪で生きる。"
+  },
+  {
+   "op": "hide",
+   "actor": "song_luka"
+  },
+  {
+   "op": "hide",
+   "actor": "song_gen"
+  },
+  {
+   "op": "hide",
+   "actor": "song_kana"
+  },
+  {
+   "op": "show",
+   "actor": "nono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "chasm_rito",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "song_yuma",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nono",
+   "text": "三つの歌は、ここでひとつの歌になった。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "chasm_rito",
+   "text": "わたしの息も、みんなの声と重なって軽いよ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "song_yuma",
+   "text": "四十二日目の朝、世界はまた歌い始めた。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "nono"
+  },
+  {
+   "op": "hide",
+   "actor": "chasm_rito"
+  },
+  {
+   "op": "hide",
+   "actor": "song_yuma"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "四十二日目の朝は満ち、三つの歌はひとつに結ばれた。これにて完。"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}
