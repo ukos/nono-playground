@@ -329,7 +329,7 @@ function renderChoices(stop) {
   });
 }
 
-/* ---------- 操作：左タップで進む、右タップで戻る ---------- */
+/* ---------- 操作：右タップで進む、左タップで戻る ---------- */
 
 function next() {
   if (!work || busy) return;
@@ -345,14 +345,14 @@ function back() {
 el.stage.addEventListener('pointerup', (e) => {
   if (e.target.closest('button')) return;
   const r = el.stage.getBoundingClientRect();
-  if (e.clientX - r.left < r.width / 2) next();
-  else back();
+  if (e.clientX - r.left < r.width / 2) back();
+  else next();
 });
 el.toTitle.addEventListener('pointerup', (e) => { e.stopPropagation(); goTitle(); });
 window.addEventListener('keydown', (e) => {
   if (!work) return;
-  if (['ArrowLeft', 'Enter', ' '].includes(e.key)) { e.preventDefault(); next(); }
-  else if (['ArrowRight', 'Backspace'].includes(e.key)) { e.preventDefault(); back(); }
+  if (['ArrowRight', 'Enter', ' '].includes(e.key)) { e.preventDefault(); next(); }
+  else if (['ArrowLeft', 'Backspace'].includes(e.key)) { e.preventDefault(); back(); }
   else if (e.key === 'Escape') goTitle();
 });
 window.addEventListener('resize', () => { layoutCurtain(); render(); });
